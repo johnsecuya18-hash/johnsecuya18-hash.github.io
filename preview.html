@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John Roderick Secuya · AI Video Ads That Sell</title>
+<meta name="description" content="AI video production and creative direction for brands and e-commerce agencies. AI UGC, drama, Pixar-style, song ads and VSLs that sell.">
+<meta name="theme-color" content="#070608">
+<meta property="og:title" content="John Roderick Secuya · AI ads that sell">
+<meta property="og:description" content="$70K+ ad spend on one creative. 3M+ views on another. AI UGC, drama, Pixar-style and VSL ads.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0913; --bg2:#120f1d; --card:#15121f; --card2:#1b1728;
+    --line:rgba(226,218,255,.10); --line2:rgba(226,218,255,.18);
+    --fg:#f4f1ff; --muted:#a59fbb; --dim:#6f6987;
+    --violet:#a78bfa; --lilac:#d4c8ff; --pink:#f0abfc;
+    --sans:"Inter Tight",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    --serif:"Instrument Serif",Georgia,serif;
+    --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+    --r:20px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--fg);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  ::selection{background:var(--violet);color:#0b0913}
+  .wrap{width:min(1240px,92vw);margin:0 auto}
+  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lilac);display:inline-flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--violet);box-shadow:0 0 12px var(--violet)}
+  em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;background:linear-gradient(100deg,var(--lilac),var(--pink) 60%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+  .muted{color:var(--muted)}
+  h2.h{font-size:clamp(36px,5.2vw,68px);font-weight:800;line-height:1.02;letter-spacing:-.035em;margin:16px 0 14px;max-width:900px}
+  h2.h em.s{font-size:1.08em}
+  .intro{color:var(--muted);font-size:18px;max-width:620px}
+  section{padding:120px 0;position:relative}
+
+  /* glow background */
+  .glow{position:absolute;pointer-events:none;border-radius:50%;filter:blur(90px);opacity:.55}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s,background .2s,border-color .2s,color .2s;white-space:nowrap}
+  .btn-w{background:var(--fg);color:#0b0913}
+  .btn-w:hover{transform:translateY(-2px);background:#fff;box-shadow:0 10px 30px rgba(167,139,250,.35)}
+  .btn-g{border:1px solid var(--line2);color:var(--fg)}
+  .btn-g:hover{border-color:var(--lilac);background:rgba(167,139,250,.08)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,9,19,.72);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-weight:900;letter-spacing:.16em;font-size:14px;display:flex;align-items:center;gap:10px}
+  .logo i{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--violet),var(--pink));display:inline-block}
+  .links{display:flex;gap:30px;font-size:15px;color:var(--muted)}
+  .links a:hover{color:var(--fg)}
+  .nav .btn{padding:10px 18px;font-size:14px}
+  .menu{display:none;width:42px;height:42px;border:1px solid var(--line2);border-radius:999px}
+  .menu span{display:block;width:16px;height:1.5px;background:var(--fg);margin:4px auto}
+
+  /* HERO */
+  .hero{padding:110px 0 70px;text-align:center;overflow:hidden}
+  .hero h1{font-size:clamp(46px,8.2vw,112px);font-weight:800;line-height:.98;letter-spacing:-.045em;margin:22px auto 22px;max-width:1050px}
+  .hero h1 em.s{font-size:1.06em;display:inline-block}
+  .hero .sub{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:720px;margin:0 auto;line-height:1.6}
+  .hero .sub b{color:var(--fg);font-weight:700}
+  .hero .ctas{display:flex;gap:12px;justify-content:center;margin-top:36px;flex-wrap:wrap}
+  .trust{margin-top:30px;display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+  .trust b{color:var(--fg);font-weight:700}
+  .trust span{display:inline-flex;align-items:center;gap:8px}
+  .trust span+span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--dim);margin-right:12px}
+  .reel{margin-top:70px;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+  .reel-track{display:flex;gap:18px;width:max-content;animation:slide 60s linear infinite}
+  .reel:hover .reel-track{animation-play-state:paused}
+  @keyframes slide{to{transform:translateX(-50%)}}
+  .reel .pc{width:210px;flex:none}
+  .reel .pc:nth-child(odd){transform:translateY(18px)}
+
+  /* poster card */
+  .pc{position:relative;border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line);cursor:pointer;aspect-ratio:9/16;isolation:isolate;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .35s}
+  .pc:hover{transform:translateY(-6px);border-color:var(--line2);box-shadow:0 24px 50px -20px rgba(167,139,250,.45)}
+  .pc.wide{aspect-ratio:16/9}
+  .pc .ph{position:absolute;inset:0;background:radial-gradient(120% 80% at 20% 10%,#2a2142,transparent 60%),radial-gradient(120% 80% at 90% 100%,#1f1733,transparent 60%),var(--card)}
+  .pc .ph::after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;color:rgba(212,200,255,.18);font-size:46px}
+  .pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .pc:hover img{transform:scale(1.05)}
+  .pc .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,9,19,.0) 40%,rgba(11,9,19,.92));z-index:1}
+  .pc .badge{position:absolute;top:12px;left:12px;z-index:2;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;background:rgba(11,9,19,.7);backdrop-filter:blur(6px);border:1px solid var(--line2);padding:5px 9px;border-radius:999px}
+  .pc .badge.hot{background:var(--fg);color:#0b0913;border-color:var(--fg)}
+  .pc .play{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(244,241,255,.92);color:#0b0913;display:grid;place-items:center;font-size:16px;z-index:2;transform:scale(.85);opacity:0;transition:.3s}
+  .pc:hover .play{opacity:1;transform:scale(1)}
+  .pc .cap{position:absolute;left:14px;right:14px;bottom:14px;z-index:2}
+  .pc .cap small{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--lilac)}
+  .pc .cap b{display:block;font-size:15px;font-weight:700;line-height:1.25;margin-top:4px}
+
+  /* LIBRARY */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:36px 0 28px}
+  .tab{padding:10px 16px;border-radius:999px;border:1px solid var(--line2);font-size:14px;color:var(--muted);transition:.2s}
+  .tab:hover{color:var(--fg);border-color:var(--lilac)}
+  .tab.on{background:var(--fg);color:#0b0913;border-color:var(--fg);font-weight:600}
+  .tab i{font-style:normal;opacity:.6;margin-left:4px;font-size:12px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;grid-auto-flow:dense}
+  .grid .pc.wide{grid-column:span 2}
+  .more{display:flex;justify-content:center;margin-top:34px}
+
+  .grid.best6{grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+  .pc .num{position:absolute;top:12px;right:12px;z-index:2;font-family:var(--mono);font-size:11px;color:var(--fg);background:rgba(11,9,19,.7);border:1px solid var(--line2);border-radius:999px;padding:5px 9px}
+  .pc .cap .sty{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#0b0913;background:var(--lilac);padding:4px 9px;border-radius:999px;margin-bottom:8px}
+  .grid.best6 .pc .cap b{font-size:19px}
+  @media (max-width:900px){.grid.best6{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){.pc .num{display:none}.grid.best6{gap:12px}.grid.best6 .pc .cap b{font-size:15px}.pc .cap .sty{font-size:9.5px}}
+  .flow{display:grid;grid-template-columns:150px 110px 1fr 40px 1fr;align-items:center;margin:42px 0 34px;gap:0}
+  .flow-hooks{display:flex;flex-direction:column;gap:14px}
+  .flow-hooks span{padding:12px 16px;border-radius:999px;background:var(--fg);color:#0b0913;font-weight:700;text-align:center;font-size:15px}
+  .flow-lines{width:100%;height:150px}
+  .flow-lines path{fill:none;stroke:var(--violet);stroke-width:2;vector-effect:non-scaling-stroke;opacity:.8}
+  .flow-hold,.flow-win{border:1px solid var(--line2);border-radius:20px;padding:20px 22px;background:linear-gradient(180deg,var(--card2),var(--card))}
+  .flow-hold small,.flow-win small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--lilac)}
+  .flow-hold b,.flow-win b{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em;margin:4px 0}
+  .flow-hold span,.flow-win span{color:var(--muted);font-size:14px}
+  .flow-win{border-color:rgba(167,139,250,.5);box-shadow:0 0 40px -12px rgba(167,139,250,.5)}
+  .flow-arrow{text-align:center;font-size:24px;color:var(--lilac)}
+  .hooks{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media (max-width:900px){.flow{grid-template-columns:1fr;gap:14px}.flow-hooks{flex-direction:row;flex-wrap:wrap}.flow-hooks span{flex:1}.flow-lines{display:none}.flow-arrow{transform:rotate(90deg)}}
+  @media (max-width:600px){.hooks{grid-template-columns:1fr 1fr 1fr;gap:8px}.hooks .pc .cap b{font-size:12px}.hooks .pc .cap small{display:none}.hooks .pc .cap .sty{font-size:9px}.hooks .pc .badge{display:none}}
+  /* RESULTS */
+  .results{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:48px}
+  .rc{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:28px;padding:30px;position:relative;overflow:hidden}
+  .rc .big{font-size:clamp(54px,7vw,96px);font-weight:800;letter-spacing:-.05em;line-height:.95}
+  .rc .lbl{color:var(--muted);margin-top:10px;font-size:16px;max-width:420px}
+  .rc .lbl b{color:var(--fg)}
+  .receipt{margin-top:26px;border:1px solid var(--line2);border-radius:16px;padding:12px;background:rgba(0,0,0,.25)}
+  .receipt .rl{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--lilac);display:flex;justify-content:space-between;margin-bottom:10px}
+  .receipt img{border-radius:10px;width:100%}
+  .rc-a{display:grid;grid-template-columns:1fr 240px;gap:26px;align-items:center;height:100%}
+  .rc-a .pc{width:100%}
+  .rc-b{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+  .rc-b .pc{aspect-ratio:auto;height:300px}
+  .chipline{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .chipline span{font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);color:var(--lilac)}
+  .mini{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+  .mini div{border:1px solid var(--line);border-radius:22px;padding:22px 24px;background:var(--card)}
+  .mini b{display:block;font-size:34px;font-weight:800;letter-spacing:-.04em}
+  .mini span{color:var(--muted);font-size:14px}
+
+  /* PROCESS */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+  .st{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:16px;min-height:380px}
+  .st .n{font-family:var(--mono);font-size:12px;color:var(--lilac);display:flex;justify-content:space-between}
+  .st .n em{font-style:normal;color:var(--dim)}
+  .st h3{font-size:22px;font-weight:700;letter-spacing:-.02em}
+  .st p{color:var(--muted);font-size:14.5px}
+  .mock{margin-top:auto;border:1px solid var(--line2);border-radius:16px;background:var(--bg2);padding:14px;font-size:13px;display:flex;flex-direction:column;gap:8px}
+  .bub{padding:9px 12px;border-radius:14px;max-width:88%;line-height:1.35}
+  .bub.l{background:#241d36;align-self:flex-start;border-bottom-left-radius:4px}
+  .bub.r{background:var(--fg);color:#0b0913;align-self:flex-end;border-bottom-right-radius:4px}
+  .bub small{display:block;font-family:var(--mono);font-size:10px;opacity:.6;margin-bottom:2px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{padding:5px 10px;border-radius:999px;background:#241d36;font-size:12px}
+  .tags span.v{background:rgba(167,139,250,.18);color:var(--lilac)}
+  .tl{display:flex;flex-direction:column;gap:6px}
+  .tl div{height:26px;border-radius:7px;display:flex;align-items:center;padding:0 10px;font-family:var(--mono);font-size:11px}
+  .tl .a{background:#2a2238;color:var(--dim);text-decoration:line-through;width:70%}
+  .tl .b{background:linear-gradient(90deg,var(--violet),var(--pink));color:#0b0913;width:92%}
+  .tl .c{background:#3a2f55;width:80%}
+  .frame{position:relative;border-radius:10px;height:92px;background:linear-gradient(135deg,#2b2240,#1a1528)}
+  .frame .pin{position:absolute;left:30%;top:28%;width:12px;height:12px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px rgba(240,171,252,.25)}
+  .frame .cm{position:absolute;left:38%;top:12%;background:var(--fg);color:#0b0913;font-size:11.5px;padding:6px 9px;border-radius:10px;max-width:58%}
+  .tool{font-family:var(--mono);font-size:11px;color:var(--dim)}
+
+  /* SYSTEMS */
+  .sys{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:48px}
+  .sc{border:1px solid var(--line);border-radius:26px;padding:30px;background:linear-gradient(180deg,var(--card2),var(--card));display:flex;flex-direction:column;gap:14px}
+  .sc .k{font-family:var(--mono);font-size:12px;color:var(--lilac);letter-spacing:.1em;text-transform:uppercase}
+  .sc h3{font-size:clamp(26px,2.8vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+  .sc p{color:var(--muted)}
+  .sc .chipline span{color:var(--fg)}
+
+  .sc.mcp{grid-column:1/-1}
+  .pipe{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:6px;counter-reset:p}
+  .ps{position:relative;border:1px solid var(--line2);border-radius:18px;padding:18px;background:rgba(255,255,255,.02);display:flex;flex-direction:column;gap:8px}
+  .ps i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--lilac);letter-spacing:.1em}
+  .ps b{font-size:17px;letter-spacing:-.01em}
+  .ps p{font-size:14px;line-height:1.5;color:var(--muted);flex:1}
+  .ps small{font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--dim);text-transform:uppercase}
+  .ps:not(:last-child)::after{content:"→";position:absolute;right:-11px;top:18px;color:var(--lilac);font-size:14px;z-index:1}
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:4px}
+  .why div{border-left:2px solid var(--lilac);padding:4px 0 4px 14px;display:flex;flex-direction:column;gap:2px}
+  .why b{font-size:15px}.why span{font-size:13.5px;color:var(--muted)}
+  @media (max-width:1000px){.pipe{grid-template-columns:1fr 1fr}.ps::after{display:none}}
+  @media (max-width:640px){.pipe,.why{grid-template-columns:1fr}}
+
+  @media (max-width:1240px){.links{gap:16px!important}.links a{font-size:13.5px}}
+  @media (max-width:1060px) and (min-width:901px){.nav .btn{display:none}}
+  /* PRODUCTION */
+  .lead{color:var(--muted);max-width:620px;margin-top:14px;font-size:17px}
+  .prod{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .pr{display:grid;grid-template-columns:96px 1fr;border:1px solid var(--line);border-radius:22px;background:var(--card);overflow:hidden}
+  .pn{border-right:1px solid var(--line);padding:20px 14px;display:flex;flex-direction:column;gap:6px;background:rgba(167,139,250,.05)}
+  .pn i{font-style:normal;font-size:30px;font-weight:800;letter-spacing:-.03em;color:var(--lilac);line-height:1}
+  .pn span{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+  .pb{padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+  .pb h3{font-size:19px;font-weight:700;letter-spacing:-.02em}
+  .pb p{color:var(--muted);font-size:14.5px;line-height:1.55;flex:1}
+  .pb small{font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--lilac);text-transform:uppercase}
+  .prod .pr:last-child{grid-column:1/-1}
+  /* WHY */
+  .cmp{margin-top:44px;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--card)}
+  .cr{display:grid;grid-template-columns:1fr 1.2fr 1.4fr;gap:18px;padding:18px 26px;border-top:1px solid var(--line);align-items:center}
+  .cr b{font-size:15.5px}
+  .cr .o{color:var(--dim);font-size:14.5px}
+  .cr .y{color:var(--fg);font-size:14.5px;display:flex;gap:10px}
+  .cr .y::before{content:"✓";color:var(--lilac);font-weight:700}
+  .cr.ch{border-top:0;background:rgba(167,139,250,.06)}
+  .cr.ch span{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+  .cr.ch .o{color:var(--dim)}.cr.ch .y{color:var(--lilac)}.cr.ch .y::before{content:none}
+  .proof{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+  .proof div{border:1px solid var(--line);border-radius:20px;padding:22px;background:linear-gradient(180deg,var(--card2),var(--card))}
+  .proof b{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:800;letter-spacing:-.04em;background:linear-gradient(100deg,var(--fg),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .proof span{color:var(--muted);font-size:14px}
+  @media (max-width:900px){.prod{grid-template-columns:1fr}.proof{grid-template-columns:1fr 1fr}.cr{grid-template-columns:1fr;gap:6px;padding:16px 20px}.cr.ch{display:none}.cr .o::before{content:"Traditional: ";color:var(--dim)}}
+  @media (max-width:520px){.pr{grid-template-columns:1fr}.pn{flex-direction:row;align-items:center;gap:12px;border-right:0;border-bottom:1px solid var(--line);padding:14px 18px}.pn i{font-size:22px}}
+
+  /* ABOUT */
+  .about{display:grid;grid-template-columns:.8fr 1.3fr;gap:56px;align-items:center;margin-top:10px}
+  .ph-card{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line2);aspect-ratio:4/5;background:var(--card)}
+  .ph-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+  .ph-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,9,19,.85))}
+  .ph-card .nm{position:absolute;left:18px;bottom:16px;z-index:1}
+  .ph-card .nm b{display:block;font-size:20px}
+  .ph-card .nm span{font-family:var(--mono);font-size:11px;color:var(--lilac);letter-spacing:.1em;text-transform:uppercase}
+  .about p.lead{font-size:clamp(19px,1.9vw,24px);color:#cfc9e6;line-height:1.45;margin-top:4px}
+  .about p.lead+p{color:var(--muted);margin-top:16px}
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px}
+  .facts div{border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--card)}
+  .facts small{font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.1em;text-transform:uppercase}
+  .facts b{display:block;font-size:16px;margin-top:3px}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .tools span{font-size:13px;padding:7px 12px;border-radius:999px;border:1px solid var(--line2);color:var(--muted)}
+
+  .about-np{display:block}
+  .about-np .facts{grid-template-columns:repeat(4,1fr)}
+  @media (max-width:900px){.about-np .facts{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){.about-np .facts{grid-template-columns:1fr}}
+  /* CTA */
+  .cta{text-align:center;padding:140px 0 120px;overflow:hidden}
+  .cta h2{font-size:clamp(44px,7.4vw,104px);font-weight:800;letter-spacing:-.045em;line-height:1;max-width:1000px;margin:18px auto 20px}
+  .cta .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+  .contacts{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:44px}
+  .contacts a{border:1px solid var(--line);border-radius:16px;padding:14px 18px;text-align:left;min-width:200px;background:var(--card);transition:.2s}
+  .contacts a:hover{border-color:var(--lilac)}
+  .contacts small{display:block;font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.1em;text-transform:uppercase}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--dim);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+
+  /* MODAL */
+  .modal{position:fixed;inset:0;background:rgba(6,5,12,.88);backdrop-filter:blur(8px);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+  .modal.open{display:flex}
+  .mbox{width:min(430px,100%);background:var(--card);border:1px solid var(--line2);border-radius:22px;overflow:hidden}
+  .mbox.wide{width:min(920px,100%)}
+  .mhead{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-size:14px;font-weight:600;gap:10px}
+  .mhead button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);flex:none}
+  .mframe{aspect-ratio:9/16;max-height:76vh;width:100%;background:#000}
+  .mbox.wide .mframe{aspect-ratio:16/9}
+  .mframe iframe{width:100%;height:100%;border:0}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.reel-track{animation:none}html{scroll-behavior:auto}}
+
+  @media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:1fr 1fr}}
+  @media (max-width:900px){
+    .links,.nav .btn{display:none}.menu{display:block}
+    .links.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:rgba(11,9,19,.97);border-bottom:1px solid var(--line);padding:8px 4vw 16px}
+    .links.open a{padding:14px 0;border-bottom:1px solid var(--line);color:var(--fg)}
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .results,.sys,.about{grid-template-columns:1fr}
+    .rc-a{grid-template-columns:1fr}
+    .rc-a .pc{max-width:260px}
+    .mini{grid-template-columns:1fr 1fr 1fr}
+    section{padding:90px 0}
+    .about .ph-card{max-width:380px}
+  }
+  @media (max-width:600px){
+    .grid{grid-template-columns:1fr 1fr;gap:10px}
+    .steps{grid-template-columns:1fr}
+    .st{min-height:0}
+    .mini{grid-template-columns:1fr}
+    .reel .pc{width:150px}
+    .pc .cap b{font-size:13px}
+    .facts{grid-template-columns:1fr}
+    .contacts a{min-width:0;flex:1 1 45%}
+    .trust{flex-direction:column;align-items:center;gap:6px}
+    .trust span+span::before{display:none}
+  }
+
+  .mframe{position:relative}
+  .mframe .mask{position:absolute;top:0;right:0;width:62px;height:62px;background:#000;z-index:2;pointer-events:auto}
+  /* ===== THEME: ultra premium (obsidian + champagne gold) ===== */
+  :root{
+    --bg:#070608; --bg2:#0b0a0c; --card:#0d0c0f; --card2:#121014;
+    --line:rgba(214,183,122,.10); --line2:rgba(214,183,122,.20);
+    --fg:#f3eee4; --muted:#a39d92; --dim:#6e695f;
+    --violet:#d6b77a; --lilac:#e9d6ab; --pink:#f6ead0;
+    --gold:#d6b77a; --gold2:#f1e2bd; --gold3:#a8854a;
+  }
+  ::selection{background:var(--gold);color:#120d04}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  header{background:rgba(7,6,8,.82);border-bottom:1px solid rgba(214,183,122,.14)}
+  .links a{letter-spacing:.02em}
+  .logo{letter-spacing:.32em}
+  .logo i{background:linear-gradient(135deg,var(--gold2),var(--gold3));box-shadow:0 0 12px rgba(214,183,122,.5)}
+  .hero h1,h2.h{font-weight:600;letter-spacing:-.04em}
+  em.s{background:linear-gradient(100deg,var(--gold2),var(--gold) 50%,var(--gold3))!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent}
+  .eyebrow{color:var(--gold);letter-spacing:.32em;font-size:11px}
+  .eyebrow::before{width:28px;height:1px;border-radius:0;background:linear-gradient(90deg,transparent,var(--gold));box-shadow:none}
+  .glow{opacity:.18!important;filter:blur(110px) saturate(.4)!important}
+  section+section{border-top:1px solid transparent;border-image:linear-gradient(90deg,transparent,rgba(214,183,122,.18),transparent) 1}
+  .btn{letter-spacing:.03em}
+  .btn-w{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,var(--gold3));color:#120d04;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+  .btn-w:hover{background:linear-gradient(135deg,#fbf0d4,var(--gold2) 50%,var(--gold));box-shadow:0 14px 40px -10px rgba(214,183,122,.45),inset 0 1px 0 rgba(255,255,255,.4)}
+  .btn-g{border-color:rgba(214,183,122,.35)}
+  .btn-g:hover{border-color:var(--gold);background:rgba(214,183,122,.06)}
+  .rc,.sc,.st,.pr,.cmp,.proof div,.mini div,.ps{border-color:rgba(214,183,122,.13)!important;background:linear-gradient(180deg,#110f13,#0b0a0d)!important;position:relative}
+  .rc::before,.sc::before,.st::before,.cmp::before{content:"";position:absolute;left:24px;right:24px;top:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(241,226,189,.55),transparent);pointer-events:none}
+  .rc .big,.proof b,.mini b{background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,var(--gold3))!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;font-weight:600!important}
+  .trust b{color:var(--gold2)}
+  .pc{border-color:rgba(214,183,122,.14)!important}
+  .pc:hover{border-color:rgba(214,183,122,.45)!important;box-shadow:0 30px 60px -25px rgba(214,183,122,.28)}
+  .pc .ph{background:radial-gradient(120% 80% at 20% 10%,#1a1712,transparent 60%),radial-gradient(120% 80% at 90% 100%,#131016,transparent 60%),var(--card)!important}
+  .pc .ph::after{color:rgba(214,183,122,.2)}
+  .pc .badge{background:rgba(7,6,8,.72);border-color:rgba(214,183,122,.3)}
+  .pc .badge.hot{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04;border-color:transparent}
+  .pc .cap .sty{background:transparent;color:var(--gold);border:1px solid rgba(214,183,122,.45)}
+  .pc .cap small{color:var(--gold2)}
+  .pc .play{background:rgba(243,238,228,.95);color:#120d04}
+  .tab{border-color:rgba(214,183,122,.2)}
+  .tab.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04;border-color:transparent}
+  .tab:hover{border-color:var(--gold)}
+  .chipline span{border-color:rgba(214,183,122,.25)}
+  .tools span{border-color:rgba(214,183,122,.2)}
+  .cr .y::before,.cr.ch .y{color:var(--gold)}
+  .cr.ch{background:rgba(214,183,122,.05)}
+  .why div{border-left-color:var(--gold)}
+  .ps i,.pn i,.st .n,.sc .k,.pb small{color:var(--gold)}
+  .pn{background:rgba(214,183,122,.04)!important}
+  .modal{background:rgba(4,3,5,.92)}
+  .pc .shade{background:linear-gradient(180deg,rgba(7,6,8,0) 40%,rgba(7,6,8,.94))!important}
+
+  /* ===== PREVIEW LAYOUT (v3) ===== */
+  html,body{overflow-x:clip}main>section{overflow-x:clip}
+  .lead{color:var(--muted)!important;font-size:17px!important;max-width:640px;margin-top:14px;line-height:1.6}
+  .shead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+  .btn-t{border:1px dashed rgba(214,183,122,.35);color:var(--gold2)}
+  .btn-t:hover{border-style:solid;border-color:var(--gold)}
+  /* hero */
+  .hx{padding:150px 0 90px;overflow:hidden}
+  .hxg{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative}
+  .pills{display:flex;gap:8px;flex-wrap:wrap}
+  .pill{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:999px;border:1px solid rgba(214,183,122,.3);color:var(--gold2)}
+  .pill.live{display:inline-flex;align-items:center;gap:8px;color:var(--fg);border-color:rgba(214,183,122,.5);background:rgba(214,183,122,.06)}
+  .pill.live i{width:7px;height:7px;border-radius:50%;background:#7ee2a8;box-shadow:0 0 10px #7ee2a8;animation:pulse 2s infinite}
+  @keyframes pulse{50%{opacity:.35}}
+  .hx h1{font-size:clamp(44px,6vw,86px);font-weight:600;letter-spacing:-.045em;line-height:1;margin:26px 0 24px}
+  .hx h1 em.s{font-size:1.05em}
+  .hxp{color:var(--muted);font-size:17.5px;line-height:1.65;max-width:600px}
+  .hxp b{color:var(--fg);font-weight:600}
+  .hx .ctas{justify-content:flex-start;margin-top:32px}
+  .ticks{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;padding:0}
+  .ticks li{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;color:var(--muted);display:flex;gap:8px;align-items:center}
+  .ticks li::before{content:"✓";color:var(--gold);font-family:var(--sans);font-weight:700}
+  /* showcase */
+  .show{border:1px solid rgba(214,183,122,.28);border-radius:28px;padding:18px;background:linear-gradient(180deg,#121014,#0a090b);box-shadow:0 40px 120px -40px rgba(214,183,122,.25),inset 0 1px 0 rgba(241,226,189,.12);position:relative}
+  .shh{display:flex;justify-content:space-between;align-items:center;padding:4px 6px 14px}
+  .shh span{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .shh em{font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--dim);border:1px solid var(--line2);border-radius:999px;padding:4px 10px}
+  .stabs{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:14px;padding:4px}
+  .sht{font-size:11px;line-height:1.25;padding:8px 4px;border-radius:10px;color:var(--muted);text-align:center;transition:.2s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sht i{display:block;font-style:normal;font-family:var(--mono);font-size:10px;color:var(--dim)}
+  .sht:hover{color:var(--fg)}
+  .sht.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04}
+  .sht.on i{color:#5a4410}
+  .sbody{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px;margin-top:14px}
+  .spost{height:auto!important;aspect-ratio:9/16!important;max-width:none!important}
+  .spost .sinfo{position:absolute;left:14px;right:14px;bottom:14px;z-index:3;display:flex;flex-direction:column;gap:4px}
+  .spost .sinfo .sty{align-self:flex-start;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:999px;border:1px solid rgba(214,183,122,.45);color:var(--gold)}
+  .spost .sinfo b{font-size:16px}.spost .sinfo small{font-family:var(--mono);font-size:10.5px;color:var(--gold2);letter-spacing:.04em}
+  .sside{display:flex;flex-direction:column;gap:12px}
+  .srole{border:1px solid var(--line);border-radius:16px;padding:16px;background:rgba(255,255,255,.015);flex:1}
+  .srole span,.sfacts small{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .srole p{margin-top:10px;color:var(--fg);font-size:15px;line-height:1.6;font-family:var(--serif);font-size:19px;font-style:italic;color:#e9e2d4}
+  .sfacts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .sfacts div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+  .sfacts b{font-size:13.5px;font-weight:600}
+  .sbtn{display:inline-flex!important;justify-content:center;width:100%}
+  /* strip */
+  .strip{padding:0 0 30px}
+  .stg4{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid rgba(214,183,122,.16);border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#100e12,#0a090b)}
+  .stg4 div{padding:26px 26px;border-left:1px solid rgba(214,183,122,.12);display:flex;flex-direction:column;gap:4px}
+  .stg4 div:first-child{border-left:0}
+  .stg4 b{font-size:clamp(28px,3vw,42px);font-weight:600;letter-spacing:-.04em;background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stg4 span{color:var(--muted);font-size:14px}
+  /* archive */
+  .ftabs{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 26px}
+  .agrid .pc{height:auto!important;aspect-ratio:9/16!important;max-width:none!important}
+  .lmwrap{display:flex;justify-content:center;margin-top:30px}
+  .lmore{color:var(--fg);border:1px solid rgba(214,183,122,.35);padding:12px 28px;border-radius:999px;font-size:14px;letter-spacing:.04em;transition:.2s}
+  .lmore:hover{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04;border-color:transparent}
+  /* pipeline */
+  .wt{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+  .wt div{border:1px solid rgba(214,183,122,.13);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px;background:linear-gradient(180deg,#110f13,#0b0a0d)}
+  .wt i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:.12em}
+  .wt b{font-size:16px}.wt span{color:var(--muted);font-size:14px}
+  .pipe2{display:grid;grid-template-columns:.85fr 1.15fr;gap:16px;margin-top:16px}
+  .stgl{display:flex;flex-direction:column;gap:6px}
+  .stg{display:flex;gap:14px;align-items:center;text-align:left;padding:13px 16px;border:1px solid var(--line);border-radius:16px;transition:.2s;background:rgba(255,255,255,.01)}
+  .stg i{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--dim);width:24px}
+  .stg b{display:block;font-size:15px;font-weight:600;color:var(--muted)}
+  .stg small{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+  .stg:hover{border-color:rgba(214,183,122,.35)}
+  .stg.on{border-color:var(--gold);background:rgba(214,183,122,.06)}
+  .stg.on i{color:var(--gold)}.stg.on b{color:var(--fg)}
+  .stgp{border:1px solid rgba(214,183,122,.2);border-radius:24px;padding:30px;background:linear-gradient(180deg,#121014,#0a090b);display:flex;flex-direction:column;gap:16px;position:sticky;top:100px;align-self:start}
+  .sph{display:flex;gap:10px;align-items:center;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .sph em{font-style:normal;color:var(--dim);border:1px solid var(--line2);padding:3px 9px;border-radius:999px}
+  .stgp h3{font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.03em}
+  .stgp>p{color:var(--muted);font-size:16px;line-height:1.65}
+  .spx{border:1px solid var(--line);border-radius:14px;padding:16px;font-family:var(--mono);font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:8px;background:#08070a}
+  .spx span,.spd span{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+  .spx .ok{color:#7ee2a8}
+  .spd div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .spd b{font-size:13px;font-weight:500;padding:8px 12px;border-radius:999px;border:1px solid rgba(214,183,122,.35);color:var(--gold2)}
+  .spn{display:flex;justify-content:space-between;gap:10px;margin-top:4px}
+  .spn button{font-size:13.5px;padding:10px 16px;border-radius:999px;border:1px solid var(--line2);color:var(--fg);transition:.2s}
+  .spn button:hover:not(:disabled){border-color:var(--gold)}
+  .spn button:disabled{opacity:.3;cursor:default}
+  /* why */
+  .wsw{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line2);border-radius:999px;margin:34px 0 22px}
+  .wsb{padding:10px 18px;border-radius:999px;font-size:14px;color:var(--muted);transition:.2s}
+  .wsb.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04}
+  .wtabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .wtab{text-align:left;padding:16px 18px;border:1px solid var(--line);border-radius:16px;font-size:16px;font-weight:600;color:var(--muted);transition:.2s;display:flex;flex-direction:column;gap:4px}
+  .wtab small{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:400}
+  .wtab.on{border-color:var(--gold);color:var(--fg);background:rgba(214,183,122,.05)}
+  .wtab.on small{color:var(--gold)}
+  .wcmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  .wc{border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px;min-height:250px}
+  .wc span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+  .wc b{font-size:24px;font-weight:600;letter-spacing:-.02em}
+  .wc p{color:var(--muted);font-size:16px;line-height:1.65;flex:1}
+  .wc em{font-style:normal;font-size:13.5px;padding-top:12px;border-top:1px solid var(--line)}
+  .wc.bad{background:#0b0a0c}.wc.bad span{color:var(--dim)}.wc.bad em{color:#d98c7a}
+  .wc.good{border-color:rgba(214,183,122,.45);background:linear-gradient(180deg,rgba(214,183,122,.07),rgba(214,183,122,.01))}
+  .wc.good span{color:var(--gold)}.wc.good em{color:var(--gold2)}
+  /* skills + tools */
+  .frow{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:30px 0 0}
+  .frow .ftabs{margin:0}
+  #sq{background:#0d0c0f;border:1px solid var(--line2);border-radius:999px;padding:12px 18px;color:var(--fg);font:inherit;font-size:14px;width:min(340px,100%);outline:none}
+  #sq:focus{border-color:var(--gold)}
+  .skg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+  .sk{display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(214,183,122,.12);border-radius:16px;padding:14px 16px;background:linear-gradient(180deg,#110f13,#0b0a0d)}
+  .sk .ok{width:22px;height:22px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:11px;color:#120d04;background:linear-gradient(135deg,var(--gold2),var(--gold))}
+  .skc{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-right:8px}
+  .core{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(214,183,122,.4);border-radius:999px;padding:1px 7px}
+  .sk b{display:block;font-size:15px;font-weight:500;margin-top:6px}
+  .tlg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .tl{border:1px solid rgba(214,183,122,.12);border-radius:18px;padding:18px;background:linear-gradient(180deg,#110f13,#0b0a0d);display:flex;flex-direction:column;gap:10px;transition:.25s}
+  .tl:hover{border-color:rgba(214,183,122,.4);transform:translateY(-2px)}
+  .tlh{display:flex;align-items:center;gap:12px}
+  .tlh .mono{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:500;color:var(--gold2);border:1px solid rgba(214,183,122,.3);background:rgba(214,183,122,.06)}
+  .tlh b{font-size:16px;font-family:var(--sans);font-weight:600;letter-spacing:-.01em}
+  .tl p{color:var(--muted);font-size:14px;line-height:1.5;flex:1}
+  .tlc{align-self:flex-start;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(214,183,122,.3);border-radius:999px;padding:3px 9px}
+  /* archives */
+  .arch{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+  .ac{border:1px solid rgba(214,183,122,.15);border-radius:22px;padding:24px;background:linear-gradient(180deg,#121014,#0a090b);display:flex;flex-direction:column;gap:10px;transition:.25s}
+  .ac:hover{border-color:var(--gold);transform:translateY(-3px)}
+  .ac small{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .ac b{font-size:21px;font-weight:600;letter-spacing:-.02em}
+  .ac p{color:var(--muted);font-size:14.5px;line-height:1.55;flex:1}
+  .ac span{font-size:14px;color:var(--gold2)}
+  .bcta{margin-top:16px;border:1px solid rgba(214,183,122,.3);border-radius:22px;padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(90deg,rgba(214,183,122,.08),rgba(214,183,122,.01))}
+  .bcta b{display:block;font-size:20px;font-weight:600}.bcta span{color:var(--muted);font-size:14.5px}
+  .bcta .btn{display:inline-flex!important}
+  /* about */
+  .abg{display:grid;grid-template-columns:1.3fr .9fr;gap:48px;align-items:start}
+  .quote{font-size:clamp(32px,4vw,54px)!important}
+  .abp{color:var(--muted);font-size:16.5px;line-height:1.75;margin-top:16px;max-width:660px}
+  .abx{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+  .abx div{border-left:2px solid var(--gold);padding:4px 0 4px 16px}
+  .abx b{display:block;font-size:16px}.abx span{color:var(--muted);font-size:14px}
+  .prof{border:1px solid rgba(214,183,122,.25);border-radius:24px;padding:24px;background:linear-gradient(180deg,#121014,#0a090b);position:sticky;top:100px}
+  .avl{display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#7ee2a8;border:1px solid rgba(126,226,168,.3);border-radius:999px;padding:5px 10px}
+  .avl i{width:7px;height:7px;border-radius:50%;background:#7ee2a8;animation:pulse 2s infinite}
+  .pfn{display:block;font-size:22px;font-weight:600;margin-top:16px}
+  .pfr{color:var(--gold2);font-size:14px}
+  .prof dl{margin:18px 0 0;display:flex;flex-direction:column}
+  .prof dl div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line)}
+  .prof dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);flex:none}
+  .prof dd{margin:0;font-size:14px;text-align:right}
+  .pfq{margin-top:16px;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.45;color:#e9e2d4;border-top:1px solid var(--line);padding-top:16px}
+  /* faq */
+  .fqw{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+  .fql{display:flex;flex-direction:column;gap:10px}
+  .fq{border:1px solid rgba(214,183,122,.14);border-radius:18px;background:linear-gradient(180deg,#110f13,#0b0a0d);padding:0 20px}
+  .fq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;padding:18px 0;font-size:16.5px;font-weight:600}
+  .fq summary::-webkit-details-marker{display:none}
+  .fq summary span{font-family:var(--mono);font-size:12px;color:var(--gold);border:1px solid rgba(214,183,122,.35);border-radius:8px;width:26px;height:26px;display:grid;place-items:center;flex:none}
+  .fq summary i{margin-left:auto;font-style:normal;color:var(--gold);font-size:20px;transition:transform .25s}
+  .fq[open] summary i{transform:rotate(45deg)}
+  .fq p{color:var(--muted);font-size:15.5px;line-height:1.7;padding:0 0 20px 40px}
+  .fq[open]{border-color:rgba(214,183,122,.4)}
+  /* contact */
+  .ctg{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;text-align:left}
+  .cta .ctl h2{margin:18px 0 18px;font-size:clamp(40px,5.4vw,78px);text-align:left}
+  .ctp{color:var(--muted);font-size:17px;line-height:1.65;max-width:560px}
+  .cta .ctl .ctas{justify-content:flex-start}
+  .cta .ctl .ticks{flex-direction:column;gap:10px}
+  .ctr{border:1px solid rgba(214,183,122,.25);border-radius:24px;padding:22px;background:linear-gradient(180deg,#121014,#0a090b);display:flex;flex-direction:column;gap:10px}
+  .ctk{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+  .chn{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:14px;padding:12px 12px 12px 16px}
+  .chn div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .chn small{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+  .chn b{font-size:14.5px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .chn a,.chn button{font-size:12.5px;padding:7px 12px;border-radius:999px;border:1px solid var(--line2);color:var(--fg);transition:.2s;flex:none}
+  .chn a{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04;border-color:transparent}
+  .chn button:hover{border-color:var(--gold)}
+  footer a{color:var(--gold2)}
+  /* responsive */
+  @media (max-width:1100px){.hxg,.abg,.fqw,.ctg{grid-template-columns:1fr}.pipe2{grid-template-columns:1fr}.stgp,.prof{position:static}.tlg{grid-template-columns:repeat(3,1fr)}.show{max-width:640px}}
+  @media (max-width:900px){.stg4{grid-template-columns:1fr 1fr}.stg4 div:nth-child(3){border-left:0}.stg4 div:nth-child(n+3){border-top:1px solid rgba(214,183,122,.12)}.wt,.wtabs{grid-template-columns:1fr 1fr}.skg{grid-template-columns:1fr 1fr}.arch{grid-template-columns:1fr}.tlg{grid-template-columns:1fr 1fr}.stgl{flex-direction:row;overflow-x:auto;padding-bottom:6px}.stg{flex:none}}
+  @media (max-width:600px){.hx{padding:120px 0 60px}.sbody{grid-template-columns:1fr}.spost{max-width:300px!important;width:100%;margin:0 auto}.stabs{grid-template-columns:repeat(3,1fr)}.wcmp,.skg,.abx{grid-template-columns:1fr}.tlg{grid-template-columns:1fr 1fr;gap:8px}.tl{padding:14px;gap:8px}.tl p{font-size:12.5px}.tlh .mono{width:30px;height:30px;font-size:11px}.tlh b{font-size:14px}.sk{padding:11px 14px}.skc{display:none}.sk b{margin-top:2px;font-size:14px}.wtabs{grid-template-columns:1fr 1fr}.stgp{padding:22px}.agrid{grid-template-columns:1fr 1fr!important}.fq p{padding-left:0}.prof dl div{flex-direction:column;gap:4px}.prof dd{text-align:left}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><i></i>JOHN SECUYA</a>
+    <nav class="links" id="links"><a href="#work">Work</a><a href="#results">Results</a><a href="#archive">Archive</a><a href="#pipeline">Pipeline</a><a href="#why">Why me</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+    <a class="btn btn-w" href="#contact">Work with me →</a>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hx" id="work">
+    <div class="glow" style="width:720px;height:720px;left:-260px;top:-200px;background:radial-gradient(circle,#5b3fd0,transparent 65%)"></div>
+    <div class="wrap hxg">
+      <div class="hxl">
+        <div class="pills"><span class="pill live"><i></i>AI Video Specialist</span><span class="pill">AI UGC</span><span class="pill">VSL</span><span class="pill">Drama</span><span class="pill">Song ads</span></div>
+        <h1>Turn your product into <em class="s">AI ads that sell.</em></h1>
+        <p class="hxp">I'm <b>John Roderick Secuya</b>, a senior AI creative specialist. For two years I've made AI video ads for e-commerce, beauty, fashion, skincare and health and wellness brands: <b>realistic UGC</b>, <b>VSLs</b>, <b>cinematic drama</b>, <b>podcast ads</b>, <b>song ads</b> and <b>animated stories</b>. You get the whole production, from script breakdown to the final captioned cut, in English or Latin American Spanish.</p>
+        <div class="ctas"><a class="btn btn-w" href="#contact">Work with me →</a><a class="btn btn-g" href="#archive">Explore the archive</a><a class="btn btn-t" href="resume.pdf" target="_blank" rel="noopener">View CV ↗</a></div>
+        <ul class="ticks"><li>Hook-first, direct-response scripts</li><li>Same face, set and product in every scene</li><li>Several hooks on one body, ready to test</li></ul>
+      </div>
+      <div class="show" id="show">
+        <div class="shh"><span>✦ Featured ads</span><em>Top 6 · one per style</em></div>
+        <div class="stabs" id="stabs"></div>
+        <div class="sbody">
+          <div class="spost pc" id="spost" data-k="" data-title=""><div class="ph"></div><img id="simg" alt=""><div class="shade"></div><span class="badge hot" id="slabel" hidden></span><span class="play">▶</span><div class="sinfo"><span class="sty" id="ssty"></span><b id="stitle"></b><small id="smeta"></small></div></div>
+          <div class="sside">
+            <div class="srole"><span>My role &amp; approach</span><p id="srole"></p></div>
+            <div class="sfacts"><div><small>Format</small><b>9:16 vertical</b></div><div><small>Style</small><b id="sstyle2"></b></div></div>
+            <button class="btn btn-w sbtn" id="splay">▶ Watch the full ad</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF STRIP -->
+  <section class="strip"><div class="wrap stg4">
+    <div><b>$70,589</b><span>ad spend on one creative</span></div>
+    <div><b>3M+</b><span>views on one UGC ad</span></div>
+    <div><b>10</b><span>video ad styles</span></div>
+    <div><b>2</b><span>languages: English &amp; LatAm Spanish</span></div>
+  </div></section>
+
+<!-- RESULTS -->
+  <section id="results">
+    <div class="glow" style="width:520px;height:520px;left:-200px;top:80px;background:radial-gradient(circle,#4c34b8,transparent 65%);opacity:.35"></div>
+    <div class="wrap" style="position:relative">
+      <span class="eyebrow rv">Results</span>
+      <h2 class="h rv">3M+ views. <em class="s">$70K+</em> in ad spend.</h2>
+      <p class="intro rv">Real numbers from real ad accounts. The receipt sits right next to it.</p>
+      <div class="results">
+        <div class="rc rv">
+          <div class="rc-a">
+            <div>
+              <div class="big">$70,589</div>
+              <p class="lbl">Ad spend behind <b>one creative</b>: "The Cabin", the Greek version, iteration 6. Scaled past $70K, proof it holds up when the budget goes up.</p>
+              <div class="receipt"><div class="rl"><span>Receipt · ad spend report</span><span>Editor: John</span></div><img src="images/proof-cabin-spend.png" alt="Ad report: the cabin greek itr, EB0_1294_ITR-6_VID, John, $70,589"></div>
+            </div>
+            <div class="pc" data-k="YW5YWFJNYzVlVXJFaDc0ZHIzbjFOT2JNd084aUJfekIx" data-title="The Cabin · $70,589 ad spend"><div class="ph"></div><img data-tk="YW5YWFJNYzVlVXJFaDc0ZHIzbjFOT2JNd084aUJfekIx" onerror="this.remove()" alt=""><div class="shade"></div><span class="badge hot">Top ad</span><span class="play">▶</span><div class="cap"><small>VSL · Greek</small><b>The Cabin</b></div></div>
+          </div>
+        </div>
+        <div class="rc rc-b rv">
+          <div>
+            <div class="big">3M+</div>
+            <p class="lbl">Views on <b>one UGC supplement ad</b> for a magnesium brand. Realistic AI talent, real product handling.</p>
+          </div>
+          <div class="pc" data-k="cThfNkp2dzBQbWZ1SV9YMmlBUmFEQlJwWjcwWFpyYWcx" data-title="Supplement Ad · 3M+ views"><div class="ph"></div><img src="images/supplement-magnesium.jpg" alt=""><div class="shade"></div><span class="badge hot">3M+ views</span><span class="play">▶</span><div class="cap"><small>UGC · Supplement</small><b>Magnesium Supplement Ad</b></div></div>
+        </div>
+      </div>
+      <div class="mini">
+        <div class="rv"><b>128</b><span>ads in the library</span></div>
+        <div class="rv"><b>10</b><span>ad styles, each with a master prompt</span></div>
+        <div class="rv"><b>2</b><span>languages: English and Latin American Spanish</span></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- ARCHIVE -->
+  <section id="archive">
+    <div class="wrap">
+      <div class="shead">
+        <div><span class="eyebrow rv">Full video archive</span>
+        <h2 class="h rv">Every style. <em class="s">Press play.</em></h2>
+        <p class="lead rv">Drama, song ads, animation, VSLs, UGC and podcast ads. Filter by style and tap any card to watch.</p></div>
+        <a class="btn btn-g rv" href="https://drive.google.com/drive/folders/11Tq3K1C1LvILClAtYhhQo6u-c_OX-eq8" target="_blank" rel="noopener">Full Drive archive ↗</a>
+      </div>
+      <div class="ftabs rv" id="ftabs"></div>
+      <div class="grid agrid" id="agrid"></div>
+      <div class="lmwrap"><button class="lmore" id="aload">Load more</button></div>
+    </div>
+  </section>
+
+<!-- CONCEPT -->
+  <section id="concept">
+    <div class="glow" style="width:520px;height:520px;right:-180px;top:60px;background:radial-gradient(circle,#4c34b8,transparent 65%);opacity:.35"></div>
+    <div class="wrap" style="position:relative">
+      <span class="eyebrow rv">Sample concept</span>
+      <h2 class="h rv">One concept. <em class="s">Three hooks.</em> One hold.</h2>
+      <p class="intro rv">Every concept ships with multiple openings on the same body. You test all three, find the hook that wins, and scale it without paying for a whole new ad.</p>
+      <div class="flow rv">
+        <div class="flow-hooks"><span>Hook 1</span><span>Hook 2</span><span>Hook 3</span></div>
+        <svg class="flow-lines" viewBox="0 0 120 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25 C60 25 60 75 120 75"/><path d="M0 75 L120 75"/><path d="M0 125 C60 125 60 75 120 75"/></svg>
+        <div class="flow-hold"><small>The hold</small><b>Same body</b><span>Story, proof and CTA stay locked</span></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-win"><small>Result</small><b>Scale the winner</b><span>Test 3 openings for the cost of 1 ad</span></div>
+      </div>
+      <div class="hooks"><div class="hk rv"><div class="pc" data-k="RzFpMGdEZnJoUWtRZzlIcWxvcG5JVFBiM1pOQWZpdXox" data-title="VSL 1 · Hook 1"><div class="ph"></div><img data-tk="RzFpMGdEZnJoUWtRZzlIcWxvcG5JVFBiM1pOQWZpdXox" loading="lazy" onerror="this.remove()" alt=""><div class="shade"></div><span class="badge hot">Hook 1</span><span class="play">▶</span><div class="cap"><span class="sty">Hook 1 + Hold</span><b>VSL 1 · Hook 1</b><small>Same body, new opening</small></div></div></div><div class="hk rv"><div class="pc" data-k="UE42SENiQXZBa0xrVFQ4aXNQV1BONXFvbjlGdGw5S3Ax" data-title="VSL 1 · Hook 2"><div class="ph"></div><img data-tk="UE42SENiQXZBa0xrVFQ4aXNQV1BONXFvbjlGdGw5S3Ax" loading="lazy" onerror="this.remove()" alt=""><div class="shade"></div><span class="badge hot">Hook 2</span><span class="play">▶</span><div class="cap"><span class="sty">Hook 2 + Hold</span><b>VSL 1 · Hook 2</b><small>Same body, new opening</small></div></div></div><div class="hk rv"><div class="pc" data-k="YTJZeVI2YmNZdTRtaVRjX0tQSkxxdnZDcnU3ZXZpaU0x" data-title="VSL 1 · Hook 3"><div class="ph"></div><img data-tk="YTJZeVI2YmNZdTRtaVRjX0tQSkxxdnZDcnU3ZXZpaU0x" loading="lazy" onerror="this.remove()" alt=""><div class="shade"></div><span class="badge hot">Hook 3</span><span class="play">▶</span><div class="cap"><span class="sty">Hook 3 + Hold</span><b>VSL 1 · Hook 3</b><small>Same body, new opening</small></div></div></div></div>
+    </div>
+  </section>
+
+  
+  <!-- PIPELINE -->
+  <section id="pipeline">
+    <div class="wrap">
+      <span class="eyebrow rv">The production system</span>
+      <h2 class="h rv">From brief to <em class="s">launch-ready ad.</em></h2>
+      <p class="lead rv">AI video without a sales argument is just decoration. This is the repeatable system behind every ad, the same for every style. Tap a stage to see what happens and what you get.</p>
+      <div class="wt rv"><div><i>01</i><b>You send the brief</b><span>Product, audience, goal. A script if you have one.</span></div><div><i>02</i><b>I produce</b><span>Every stage below, start to finish.</span></div><div><i>03</i><b>You review</b><span>Notes on each version, revisions included.</span></div><div><i>04</i><b>You launch</b><span>Files for every hook, ready to test.</span></div></div>
+      <div class="pipe2 rv">
+        <div class="stgl" id="stgl"><button class="stg on" data-i="0"><i>01</i><span><b>Brief &amp; reference teardown</b><small>Research</small></span></button><button class="stg" data-i="1"><i>02</i><span><b>Script &amp; hook stack</b><small>Writing</small></span></button><button class="stg" data-i="2"><i>03</i><span><b>Style lock</b><small>Look</small></span></button><button class="stg" data-i="3"><i>04</i><span><b>Characters &amp; locations</b><small>Cast</small></span></button><button class="stg" data-i="4"><i>05</i><span><b>Shot list &amp; prompts</b><small>Plan</small></span></button><button class="stg" data-i="5"><i>06</i><span><b>Image &amp; video generation</b><small>Make</small></span></button><button class="stg" data-i="6"><i>07</i><span><b>Voice, lip-sync &amp; music</b><small>Sound</small></span></button><button class="stg" data-i="7"><i>08</i><span><b>Edit &amp; captions</b><small>Edit</small></span></button><button class="stg" data-i="8"><i>09</i><span><b>QA &amp; export</b><small>Deliver</small></span></button></div>
+        <div class="stgp" id="stgp"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap">
+      <span class="eyebrow rv">The direct-response difference</span>
+      <h2 class="h rv">Why most AI ads don't sell, <em class="s">and how I fix it.</em></h2>
+      <p class="lead rv">Anyone can generate a pretty AI clip. If nobody buys, it's expensive wallpaper. Here's what changes when the ad is built to sell.</p>
+      <div class="wsw rv"><button class="wsb on" data-v="ai">vs generic AI video</button><button class="wsb" data-v="tr">vs traditional shoot</button></div>
+      <div class="wv" id="wv-ai">
+        <div class="wtabs"><button class="wtab on" data-i="0"><small>Metric 01</small>The hook</button><button class="wtab" data-i="1"><small>Metric 02</small>The script</button><button class="wtab" data-i="2"><small>Metric 03</small>Consistency</button><button class="wtab" data-i="3"><small>Metric 04</small>Pacing &amp; CTA</button></div>
+        <div class="wcmp"><div class="wc bad"><span>Generic AI video</span><b id="wt1"></b><p id="wb"></p><em>Result: wasted spend, fast scroll-away</em></div><div class="wc good"><span>John's system</span><b id="wt2"></b><p id="wg"></p><em>Result: an ad built to hold attention and convert</em></div></div>
+      </div>
+      <div class="wv" id="wv-tr" hidden>
+        <div class="cmp"><div class="cr ch"><b></b><span class="o">Traditional shoot</span><span class="y">AI video with John</span></div><div class="cr"><b>Actors &amp; locations</b><span class="o">Casting, booking, travel and set days</span><span class="y">Consistent AI characters in any setting, no shoot day</span></div><div class="cr"><b>New hooks to test</b><span class="o">Reshoot or settle for what you have</span><span class="y">New hooks on the same body, fast</span></div><div class="cr"><b>Languages</b><span class="o">New talent or dubbing</span><span class="y">English and LatAm Spanish versions</span></div><div class="cr"><b>Styles</b><span class="o">Usually one look per crew</span><span class="y">10 styles, from drama to Pixar 3D to UGC</span></div><div class="cr"><b>Revisions</b><span class="o">Reschedule and reshoot</span><span class="y">Fix the scene and send V2</span></div><div class="cr"><b>Scaling winners</b><span class="o">Start over for each variation</span><span class="y">Reuse the characters, swap angles and hooks</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="shead"><div><span class="eyebrow rv">Full capability roster</span>
+      <h2 class="h rv">Skills &amp; <em class="s">disciplines.</em></h2>
+      <p class="lead rv">Everything that goes into a winning AI ad: generation, direct-response creative and the production workflow that ties it together.</p></div></div>
+      <div class="frow rv"><input id="sq" type="search" placeholder="Search skills, like claymation or lip-sync" aria-label="Search skills"><div class="ftabs" id="stb"></div></div>
+      <div class="skg" id="skg"><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>Advanced prompt engineering</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>AI image &amp; video generation</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>Realistic AI UGC production</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><b>AI talking avatars &amp; influencers</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><b>AI voice integration &amp; lip-sync</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>Character &amp; scene consistency</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><b>AI animation &amp; claymation</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>Master prompt library development</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><span class=core>Core</span><b>Direct-response video ads</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><span class=core>Core</span><b>Video sales letters (VSL)</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><span class=core>Core</span><b>Cinematic AI drama ads</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>AI podcast &amp; testimonial ads</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>AI song ads</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>Product demonstrations</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>AI product visualization</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>Visual storytelling &amp; creative direction</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>Script breakdown &amp; storyboarding</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>Shot planning &amp; camera direction</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><span class=core>Core</span><b>AI image-to-video workflows</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><span class=core>Core</span><b>End-to-end AI production</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><span class=core>Core</span><b>Hook variations &amp; creative iteration</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>A-roll &amp; B-roll editing</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>Brand &amp; product consistency</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>Multi-platform content production</b></div></div><div class="sk" data-c="AI systems"><span class="ok">✓</span><div><span class="skc">AI systems</span><span class=core>Core</span><b>Custom Claude skills for every production step</b></div></div><div class="sk" data-c="AI systems"><span class="ok">✓</span><div><span class="skc">AI systems</span><b>MCP-connected workflow (Drive, generation, review)</b></div></div><div class="sk" data-c="AI systems"><span class="ok">✓</span><div><span class="skc">AI systems</span><span class=core>Core</span><b>Bilingual production: English &amp; LatAm Spanish</b></div></div><div class="sk" data-c="AI systems"><span class="ok">✓</span><div><span class="skc">AI systems</span><b>Reusable style templates for 10 ad styles</b></div></div></div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools">
+    <div class="wrap">
+      <div class="shead"><div><span class="eyebrow rv">Full production stack</span>
+      <h2 class="h rv">Tools &amp; <em class="s">software.</em></h2>
+      <p class="lead rv">The engines and apps in my daily workflow, and what each one is used for.</p></div></div>
+      <div class="ftabs rv" id="ttb"></div>
+      <div class="tlg" id="tlg"><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">Kl</span><b>Kling</b></div><p>Physical motion, product handling and camera moves</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">Se</span><b>Seedance</b></div><p>Cinematic scenes and multi-shot drama sequences</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">Hi</span><b>Higgsfield</b></div><p>Camera control and stylized cinematic motion</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">WA</span><b>WAN</b></div><p>Fast image-to-video iterations</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">Ru</span><b>Runway</b></div><p>Shot extensions, edits and motion passes</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">He</span><b>HeyGen</b></div><p>Talking avatars and multilingual lip-sync</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI image"><div class="tlh"><span class="mono">GP</span><b>GPT Image</b></div><p>Product staging and composition for keyframes</p><span class="tlc">AI image</span></div><div class="tl" data-c="AI image"><div class="tlh"><span class="mono">Na</span><b>Nano Banana</b></div><p>Character consistency and photoreal detail</p><span class="tlc">AI image</span></div><div class="tl" data-c="AI image"><div class="tlh"><span class="mono">Se</span><b>Seedream</b></div><p>Character and location sheets for animated styles</p><span class="tlc">AI image</span></div><div class="tl" data-c="AI image"><div class="tlh"><span class="mono">So</span><b>Soul</b></div><p>Realistic creator portraits for UGC</p><span class="tlc">AI image</span></div><div class="tl" data-c="Editing"><div class="tlh"><span class="mono">Ca</span><b>CapCut Pro</b></div><p>Retention edit, captions, SFX and hook versions</p><span class="tlc">Editing</span></div><div class="tl" data-c="AI systems"><div class="tlh"><span class="mono">Cl</span><b>Claude</b></div><p>Briefs, scripts and custom production skills over MCP</p><span class="tlc">AI systems</span></div><div class="tl" data-c="AI systems"><div class="tlh"><span class="mono">Ch</span><b>ChatGPT</b></div><p>Angle research and hook brainstorming</p><span class="tlc">AI systems</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Su</span><b>Sunra.ai</b></div><p>Image and video generation workspace</p><span class="tlc">Platforms</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Ki</span><b>Kie.ai</b></div><p>Model access for generation at scale</p><span class="tlc">Platforms</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Fi</span><b>Figma Weavy</b></div><p>Node-based visual workflows and storyboards</p><span class="tlc">Platforms</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Ar</span><b>ArgoLink</b></div><p>Production platform for AI content</p><span class="tlc">Platforms</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Go</span><b>Google Drive</b></div><p>Project folders, versions and delivery</p><span class="tlc">Platforms</span></div></div>
+    </div>
+  </section>
+
+<!-- SYSTEMS -->
+  <section id="systems">
+    <div class="wrap">
+      <span class="eyebrow rv">Systems</span>
+      <h2 class="h rv">Built on systems, <em class="s">not luck.</em></h2>
+      <div class="sys">
+        <div class="sc rv">
+          <span class="k">A · Prompt library</span>
+          <h3>A master prompt for every video style.</h3>
+          <p>Every project starts from a tested base, so characters stay consistent, the look stays on-brand and turnaround stays fast.</p>
+          <div class="chipline"><span>AI Drama</span><span>Claymation</span><span>Pixar 3D</span><span>Song Ads</span><span>AI UGC</span><span>Skeleton Explainers</span><span>Podcasts</span><span>VSLs</span><span>Supplement Ads</span><span>Street Interviews</span></div>
+        </div>
+        <div class="sc rv">
+          <span class="k">B · Claude skills + MCP</span>
+          <h3>An AI production pipeline, not just prompts.</h3>
+          <p>I've built my own library of custom Claude skills, one for each step of making an ad. Through <b>MCP</b> (Model Context Protocol), Claude connects straight to the tools I work in. So it can read your brief, pull files from Drive, prep the generation and hand off the edit without me copying things between apps.</p>
+          <div class="chipline"><span>Custom Claude skills</span><span>MCP-connected</span><span>Brief → final edit</span><span>Repeatable</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- ARCHIVES -->
+  <section id="proof">
+    <div class="wrap">
+      <span class="eyebrow rv">Archives &amp; proof</span>
+      <h2 class="h rv">See everything <em class="s">for yourself.</em></h2>
+      <div class="arch">
+        <a class="ac rv" href="https://drive.google.com/drive/folders/11Tq3K1C1LvILClAtYhhQo6u-c_OX-eq8" target="_blank" rel="noopener"><small>Google Drive archive</small><b>AI video portfolio folder</b><p>Full-length exports across drama, UGC, VSL, song, animation and podcast ads.</p><span>Open the Drive ↗</span></a>
+        <a class="ac rv" href="#results"><small>Verified results</small><b>Ad spend receipt</b><p>The ad report behind $70,589 in spend on one creative, with my name on it as the editor.</p><span>See the receipt ↓</span></a>
+        <a class="ac rv" href="resume.pdf" target="_blank" rel="noopener"><small>PDF document</small><b>Resume / CV</b><p>Experience, core expertise, specializations and the full AI tool stack.</p><span>View the CV ↗</span></a>
+      </div>
+      <div class="bcta rv"><div><b>Ready to test AI ads for your brand?</b><span>Send your product and I'll suggest angles and hooks to test.</span></div><a class="btn btn-w" href="#contact">Work with me →</a></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap abg">
+      <div>
+        <span class="eyebrow rv">Background &amp; approach</span>
+        <h2 class="h rv quote">“I think in <em class="s">hooks and sales</em> before I write a single prompt.”</h2>
+        <p class="rv abp">I've spent two years making AI ads for brands that run them with real budgets. In paid ads there's no partial credit: the hook holds attention and the ad sells, or the money is gone.</p>
+        <p class="rv abp">So I combine direct-response storytelling with realistic AI visuals. I build photoreal characters and keep their identity, wardrobe, setting and product the same across every scene. I use real bottle, packaging and applicator references so the product is handled right. And I keep a library of master prompts for every style, so each project starts from something already tested.</p>
+        <p class="rv abp">The result: ads that look and feel like real content, with new hooks and versions in a fraction of the time a shoot would take.</p>
+        <div class="abx rv"><div><b>Brand-safe consistency</b><span>Faces, outfits, colors and labels stay the same from cut to cut.</span></div><div><b>Testing speed</b><span>New angles and hooks without booking actors or studios.</span></div></div>
+      </div>
+      <aside class="prof rv">
+        <div class="pfh"><span class="avl"><i></i>Available for projects</span></div>
+        <b class="pfn">John Roderick Secuya</b><span class="pfr">Senior AI Creative Specialist</span>
+        <dl>
+          <div><dt>Core discipline</dt><dd>AI video ads, UGC, VSLs &amp; drama</dd></div>
+          <div><dt>Video engines</dt><dd>Kling, Seedance, Higgsfield, WAN, Runway</dd></div>
+          <div><dt>Image &amp; avatars</dt><dd>Nano Banana, Seedream, GPT Image, HeyGen</dd></div>
+          <div><dt>Edit &amp; systems</dt><dd>CapCut Pro, Claude skills + MCP</dd></div>
+          <div><dt>Platforms</dt><dd>Meta, TikTok, YouTube Shorts</dd></div>
+          <div><dt>Based in</dt><dd>Philippines · GMT+8</dd></div>
+        </dl>
+        <p class="pfq">“The goal isn't to show off AI. It's to make someone stop scrolling, feel the problem and buy.”</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap fqw">
+      <div><span class="eyebrow rv">Common questions</span>
+      <h2 class="h rv">Frequently asked <em class="s">questions.</em></h2>
+      <p class="lead rv">Everything clients usually ask before we start.</p></div>
+      <div class="fql"><details class="fq rv" open><summary><span>Q</span>What do you need from me to start?<i>+</i></summary><p>Your product, your audience and what you want the ad to do. A script is great but not required: send a brief or a winning reference ad and I&#x27;ll write the script and hooks. Product photos or packaging help me match the real thing.</p></details><details class="fq rv"><summary><span>Q</span>Can we test more than one hook?<i>+</i></summary><p>Yes. Every concept can ship with several openings on the same body, so you test them side by side and scale the winner without paying for a whole new ad.</p></details><details class="fq rv"><summary><span>Q</span>How do you keep the same person and product in every scene?<i>+</i></summary><p>Before any video is made, I build character sheets, location plates and product references. Every clip is generated from those, then checked for faces, hands, labels and continuity.</p></details><details class="fq rv"><summary><span>Q</span>Which styles and languages do you make?<i>+</i></summary><p>Ten styles, including AI drama, realistic UGC, VSLs, podcast ads, song ads, Pixar-style 3D and claymation. I produce in English and Latin American Spanish.</p></details><details class="fq rv"><summary><span>Q</span>What formats do I get?<i>+</i></summary><p>Vertical 9:16 for Meta, TikTok and YouTube Shorts by default, with a version for each hook. Other sizes are available on request.</p></details><details class="fq rv"><summary><span>Q</span>How long does it take?<i>+</i></summary><p>It depends on the length and the style. A short UGC ad moves faster than a multi-scene drama or a long VSL. You get a clear timeline with the quote, before anything starts.</p></details><details class="fq rv"><summary><span>Q</span>What about revisions?<i>+</i></summary><p>You review each version and leave notes, and I revise based on your feedback and campaign needs before final delivery.</p></details></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="glow" style="width:760px;height:760px;left:50%;top:-120px;margin-left:-380px;background:radial-gradient(circle,#4f36c4,transparent 65%);opacity:.45"></div>
+    <div class="wrap ctg" style="position:relative">
+      <div class="ctl">
+        <span class="eyebrow rv">Let's work</span>
+        <h2 class="rv">Got a product? <em class="s">I'll bring the sales.</em></h2>
+        <p class="rv ctp">Whether you need a batch of AI UGC ads, fresh hooks for a tired winner or a full VSL, tell me about your product and I'll map out what to test.</p>
+        <ul class="ticks rv"><li>Angle and hook ideas for your product</li><li>The right style for your audience</li><li>A clear plan and timeline before anything starts</li></ul>
+        <div class="ctas rv"><a class="btn btn-w" href="mailto:johnsecuya18@gmail.com">Email me →</a><a class="btn btn-g" href="https://wa.me/639770559761" target="_blank" rel="noopener">Message on WhatsApp</a></div>
+      </div>
+      <div class="ctr rv">
+        <span class="ctk">Direct contact</span>
+        <div class="chn"><div><small>Email</small><b>johnsecuya18@gmail.com</b></div><a href="mailto:johnsecuya18@gmail.com">Email</a><button data-copy="johnsecuya18@gmail.com">Copy</button></div>
+        <div class="chn"><div><small>WhatsApp</small><b>+63 977 055 9761</b></div><a href="https://wa.me/639770559761" target="_blank" rel="noopener">Chat</a><button data-copy="+639770559761">Copy</button></div>
+        <div class="chn"><div><small>Discord</small><b>yuan04723</b></div><a href="https://discord.com/users/yuan04723" target="_blank" rel="noopener">Open</a><button data-copy="yuan04723">Copy</button></div>
+        <div class="chn"><div><small>Resume</small><b>CV · PDF</b></div><a href="resume.pdf" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> John Roderick Secuya · AI Video Specialist</span><a href="#top">Back to top ↑</a></div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video player">
+  <div class="mbox" id="mbox"><div class="mhead"><span id="mtitle">Video</span><button id="mclose" aria-label="Close">✕</button></div><div class="mframe" id="mframe"></div></div>
+</div>
+
+
+<script>
+const _d=s=>atob(s).split('').reverse().join('');
+const TH=k=>'https://drive.google.com/thumbnail?id='+_d(k)+'&sz=w720';
+const PV=k=>'https://drive.google.com/file/d/'+_d(k)+'/preview';
+document.querySelectorAll('img[data-tk]').forEach(i=>{i.src=TH(i.dataset.tk)});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const FEAT=[{"k": "WFp6VzlSWFZ0X3gtUmZpY0tVdG5fRDJJaXhZTDFEWVUx", "style": "Pixar 3D Song Ad", "title": "Pixar-Style Song Ad", "meta": "English · Animated song story", "img": "images/song-beach.jpg", "fb": "", "letter": "A", "role": "Original song story in Pixar-style 3D. I built the characters, timed every scene to the lyrics and cut it to the beat."}, {"k": "MXpqb096akJGRnNMLXFab3NmQ3ZHZ3dCOW5mTjhGa1Ex", "style": "AI Drama Film", "title": "AI Drama Film", "meta": "Cinematic story ad", "img": "", "fb": "", "letter": "B", "role": "Cinematic drama with one consistent cast across every scene, written dialogue, lip-sync and a story that lands on the product."}, {"k": "cVowQjNNSUN2WDBHLUlKRExHUlBKMmlGdFlwdEQzYTEx", "style": "Claymation", "title": "Claymation Explainer", "meta": "Spanish · Beauty explainer", "img": "", "fb": "images/claymation-botox-2.jpg", "letter": "C", "role": "Spanish beauty explainer in a handmade claymation look. Same characters and set from the first frame to the last."}, {"k": "YW5YWFJNYzVlVXJFaDc0ZHIzbjFOT2JNd084aUJfekIx", "style": "VSL", "title": "The Cabin", "meta": "Greek · Iteration 6", "img": "", "fb": "", "label": "$70K+ ad spend", "letter": "D", "role": "Greek-language VSL, iteration 6. One of the creatives behind $70,589 in ad spend, proof it holds up when the budget scales."}, {"k": "SlZ5eEV3WGdPZ0ktMG5iQUJ0UEMtVlk4QVFmN0J3dXAx", "style": "AI Podcast Ad", "title": "AI Podcast Ad", "meta": "English · Conversation format", "img": "images/podcast.jpg", "fb": "", "letter": "E", "role": "Two-host podcast-style ad. Natural conversation, synced voices and the product worked into the talk, not bolted on."}, {"k": "ZjBpclhheUpXaXpCRXpmY0tmTmtDa3o4Z1h3MkhWeXQx", "style": "AI UGC Testimonial", "title": "UGC Product Testimonial", "meta": "Creator-style product review", "img": "", "fb": "", "letter": "F", "role": "Realistic AI UGC that looks phone-filmed: believable creator, real product handling and a hook in the first seconds."}], ARCH=[{"k": "WFp6VzlSWFZ0X3gtUmZpY0tVdG5fRDJJaXhZTDFEWVUx", "title": "Pixar-Style Song Ad", "meta": "English · Animated song story", "img": "images/song-beach.jpg", "style": "Song Ads", "label": ""}, {"k": "MXpqb096akJGRnNMLXFab3NmQ3ZHZ3dCOW5mTjhGa1Ex", "title": "AI Drama Film", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads", "label": ""}, {"k": "cVowQjNNSUN2WDBHLUlKRExHUlBKMmlGdFlwdEQzYTEx", "title": "Claymation Explainer", "meta": "Spanish · Beauty explainer", "img": "images/claymation-botox-2.jpg", "style": "Animations", "label": ""}, {"k": "YW5YWFJNYzVlVXJFaDc0ZHIzbjFOT2JNd084aUJfekIx", "title": "The Cabin", "meta": "Greek · Iteration 6", "img": "", "style": "VSL", "label": "$70K+ ad spend"}, {"k": "SlZ5eEV3WGdPZ0ktMG5iQUJ0UEMtVlk4QVFmN0J3dXAx", "title": "AI Podcast Ad", "meta": "English · Conversation format", "img": "images/podcast.jpg", "style": "Podcast", "label": ""}, {"k": "ZjBpclhheUpXaXpCRXpmY0tmTmtDa3o4Z1h3MkhWeXQx", "title": "UGC Product Testimonial", "meta": "Creator-style product review", "img": "", "style": "UGC", "label": ""}, {"k": "TUdJRHNma09aY2NWM08tR3A1Tkkzei1mSU1KS3JVSmMx", "title": "Drama: The Reunion", "meta": "English", "img": "", "style": "Drama Ads"}, {"k": "NjZ1Z2NjMjBOdnhqMXRkNmU5Nl9yOHlQeGx3YkdKVkkx", "title": "Drama: Full Story", "meta": "English · Hook 2", "img": "", "style": "Drama Ads"}, {"k": "TlpreUNIN0NFaVpEWFZkUUtnR256VWp0UjJKbHNaMkkx", "title": "Drama: Hook + Body", "meta": "English · Hook 1", "img": "", "style": "Drama Ads"}, {"k": "QkxURGNTZm1vendiQmtiTUNYRm9DZWtMZ2p6bGtWcTgx", "title": "Drama: The Bed Date", "meta": "English", "img": "", "style": "Drama Ads"}, {"k": "aHgwY2ozb3BRb0xYclZYc1RHTllJRUdiaG1DUFNIbWMx", "title": "Drama: The Airport", "meta": "English", "img": "", "style": "Drama Ads"}, {"k": "bnE4YmVPLXAzMldVeVI3U3dQcG52bFVLUV92Wjc3X0cx", "title": "AI Drama Film 01", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads"}, {"k": "eG5vQ3BzT0t6NFNQOGUyMjJpUkR6bXNhN1JjbGdKa0Mx", "title": "AI Drama Film 02", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads"}, {"k": "ckgzc21wYU1PLWNqVUZHRDZLUzdiQmh1Q1U1NnlZSzcx", "title": "AI Drama Film 03", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads"}, {"k": "Z3BBcVRUdVkxS3Z4NnNMYnlldlBydUlIcUxCTEsxUmsx", "title": "Drama: The Bed Date", "meta": "Spanish · Hook 2", "img": "", "style": "Drama Ads"}, {"k": "aEpOMG1zNG94M1g1UjBXeUJ1NnZNdVlCaTdielpWOHkx", "title": "AI Drama Film 04", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads"}, {"k": "dXNocTN2UzlIdVVxVS0xS1V5NTFtc1RaLUoyNGplYkQx", "title": "GeniusMind Song Ad", "meta": "English · 3:33 song story", "img": "", "style": "Song Ads"}, {"k": "SHlqRVU2SHFqSDJSc1JvNHlGdGxaZE1pbHJudlI2bkkx", "title": "Song Ad: Seoul", "meta": "English", "img": "images/song-seoul.jpg", "style": "Song Ads"}, {"k": "LWRzQkNoOVRlU3NBMFpXTm5GaC1oMUxNNU8xZjN3WnMx", "title": "Song Ad: The Husband", "meta": "Spanish", "img": "images/song-husband-es.jpg", "style": "Song Ads"}, {"k": "SVNkQjFsbUg4ejJ6LVEwRXc4bzh5eHJtYWI4cWlkYjAx", "title": "AI Song Ad", "meta": "Animated song story", "img": "", "style": "Song Ads"}, {"k": "UnBOX25WbXk2UGlpeGVoUlhCNk1HTE9SeGE5eXR4NVgx", "title": "Song Ad: Mistakes", "meta": "Spanish", "img": "", "style": "Song Ads"}, {"k": "Q1dXbVlBZjRNbVdnelNSTjhBQ2FwUGFKdkVRU0tELXIx", "title": "Pixar-Style Animation", "meta": "Pixar 3D", "img": "", "style": "Animations"}, {"k": "ZFZORTZOQWdPNGE0TWV4VkRwUEx1cl81NS1jNnNDeHgx", "title": "Pixar-Style Health Ad", "meta": "English · Pixar 3D", "img": "images/pixar-mirror.jpg", "style": "Animations"}, {"k": "NGYwckI1eE5uZTU2X0VlNkhibHF5UUM2WFQxTmF6cTYx", "title": "Pixar-Style Mascot Ad", "meta": "English · Pixar 3D", "img": "images/pixar-salt.jpg", "style": "Animations"}, {"k": "R3hjc250Qk9rTjJfOVlWelIyTC1RcGtWdlBTclZtXzEx", "title": "Skeleton Explainer", "meta": "English · 3D x-ray", "img": "images/skeleton-coffee.jpg", "style": "Animations"}, {"k": "V2hHWHpxVGU0QXpEQUlVb1NMRW04ZUQyNU5aa2xxc2Ux", "title": "Animated Product Ad", "meta": "3D animation", "img": "", "style": "Animations"}, {"k": "dFBuMDlVZ1I2c0E0ckwwd0xVeG0zR0wzVXBVRFZGUVQx", "title": "Video Sales Letter 01", "meta": "Direct response", "img": "", "style": "VSL"}, {"k": "azdXSHhwLXV1dUJzWkJJOTFLZUF5MUx1cXI5Q1BYUm0x", "title": "High-Performing VSL", "meta": "Top performer", "img": "", "style": "VSL"}, {"k": "U3Y1ejZQVFhMOXRhRXFkX2JvUHZqTU5BSjlQSkJHTVcx", "title": "Video Sales Letter 02", "meta": "Direct response", "img": "", "style": "VSL"}, {"k": "LVA1ZnJYSFdRcjlhbE5wb0o5T1ZRdWtVWlNlOXloYzUx", "title": "Spanish VSL", "meta": "Spanish · Beauty", "img": "images/vsl-mirror-es.jpg", "style": "VSL"}, {"k": "UUlKN3ExS2lSRjNhR0VIbzh5NXFDUjdnY0NUcFF2SVYx", "title": "Video Sales Letter 03", "meta": "Direct response", "img": "", "style": "VSL"}, {"k": "Q1JfMHRVd29ZWmFaM0kyMDZsUGRNaTY2NU1QOFY1eGwx", "title": "UGC: Wellness Trend", "meta": "English", "img": "images/ugc-lymphatic.jpg", "style": "UGC"}, {"k": "YTFDLVc3R3RzMkpiR0huMHZna21qNGpCcWw1dXBjS0Ex", "title": "Realistic AI UGC 01", "meta": "Creator testimonial", "img": "", "style": "UGC"}, {"k": "bG85X29wSnMzUDNXdl9zU3JHWmgyWjhXbTJ1ZEpFcmIx", "title": "UGC: Audience Q&A", "meta": "English", "img": "images/ugc-audience.jpg", "style": "UGC"}, {"k": "Q3NJX0lOLTB0Yk92V0dEYllUcGg1a1RDT0RJSUdVZ2wx", "title": "Realistic AI UGC 02", "meta": "Creator clip", "img": "", "style": "UGC"}, {"k": "NzdRRjNnT3Ytd3d3cmVUU2V5NmIxdEtFOS10OG1EaGox", "title": "UGC: Post-Workout", "meta": "English", "img": "images/ugc-gym.jpg", "style": "UGC"}, {"k": "ODhGOFJuRTJGWUk2cl9DS0Zjc1Y1RGU2VzJocVJDTVQx", "title": "Realistic AI UGC 03", "meta": "Creator clip", "img": "", "style": "UGC"}, {"k": "bXFyb3JvUkFfcjI1U1FiakNqdVdTaGFzc3Q1bGk5ekQx", "title": "UGC: Gym Selfie", "meta": "English", "img": "images/ugc-gym-2.jpg", "style": "UGC"}, {"k": "X2FTNVNzcDQ0NHE0VHJXZ3diMjBOdVdGWTIxZTZ3b1Ex", "title": "UGC: Before & After", "meta": "Skincare", "img": "images/ugc-puffy-face.jpg", "style": "UGC"}, {"k": "a3BHTFRZeFcycXlUbHVxVllJLURxUno0Mmdjc0VIS3Qx", "title": "AI Podcast Ad 02", "meta": "Conversation format", "img": "", "style": "Podcast"}], STYLES=["Drama Ads", "Song Ads", "Animations", "VSL", "UGC", "Podcast"], STAGES=[["Research", "Brief & reference teardown", "I study your product, audience and claims, then break down a winning reference ad: the hook, the pacing, the angles and why it converts.", ["Read the brief, product and audience", "Tear down a winning reference ad", "List what we can and can't claim"], ["Production brief", "Reference teardown", "Angle list"]], ["Writing", "Script & hook stack", "Angles and personas, a claims check so nothing risky gets said, then the script plus three or more hooks to test on one body.", ["Pick the strongest angle", "Write the script around problem, proof and CTA", "Write 3+ openings for the same body"], ["Approved script", "Hook stack", "Claims check"]], ["Look", "Style lock", "One look chosen up front, like cinematic drama, Pixar 3D, claymation, UGC or animated, with lighting, palette and lens locked so every shot matches.", ["Choose the style for the audience", "Lock lighting, palette and lens", "Approve one style frame"], ["Style frame", "Look notes"]], ["Cast", "Characters & locations", "Character sheets and location plates built as references, so the same face, outfit, set and product carry through every scene.", ["Build character sheets", "Build location plates", "Load real product references"], ["Character sheets", "Location plates", "Product references"]], ["Plan", "Shot list & prompts", "A shot direction table with shot size, angle, camera move and acting for every line, plus the B-roll, all written as generation prompts.", ["Plan camera and acting per line", "Plan B-roll for every claim", "Write the prompt sheet"], ["Shot direction table", "B-roll list", "Prompt sheet"]], ["Make", "Image & video generation", "Keyframes first, then clips in Kling, Seedance, Higgsfield and others. Every clip is checked for faces, hands, product and continuity, and redone if it fails.", ["Generate keyframes", "Turn keyframes into clips", "Check every clip, redo the misses"], ["Approved clips"]], ["Sound", "Voice, lip-sync & music", "Voiceover or dialogue, lip-sync, an original song for song ads, plus SFX and music mixed to sit under the voice.", ["Record AI voices with real emotion", "Sync lips to dialogue", "Mix music and SFX under the voice"], ["Voice and dialogue", "Music and SFX"]], ["Edit", "Edit & captions", "Assembly in CapCut Pro with cuts timed to the voice, word-accurate captions, on-screen text and the product reveal. Every hook gets its own version.", ["Cut to the voice", "Add word-accurate captions", "Export one version per hook"], ["Hook versions", "Captioned cuts"]], ["Deliver", "QA & export", "A final check of sound levels, captions, sync and the product shot, then export in the formats you need for Meta, TikTok and YouTube Shorts.", ["Check levels, captions and sync", "Check the product shot", "Export per platform"], ["Launch-ready files"]]], WHY=[["The hook", "First seconds", "Slow camera pan, a logo and some music. The viewer scrolls away before they know what's being sold.", "A pattern interrupt and the problem on screen from the first frame, plus three openings on the same body so you can test which one wins."], ["The script", "Emotional arc", "Pretty clips with no sales argument behind them. It looks expensive and sells nothing.", "Direct-response structure: problem, agitation, proof, product and a clear call to action, with a claims check so nothing risky gets said."], ["Consistency", "Faces & product", "Faces, outfits and product labels change from shot to shot, and viewers notice instantly.", "Character sheets, location plates and real product references keep the same person, set and label in every scene."], ["Pacing & CTA", "Retention to the end", "One long take, flat audio and an ending that fades out with no ask.", "Cuts timed to the voice, word-accurate captions, a clean product reveal and a CTA the viewer can't miss."]];
+// featured showcase
+(function(){const tb=document.getElementById('stabs');let cur=0;
+tb.innerHTML=FEAT.map((v,i)=>`<button class="sht${i?'':' on'}" data-i="${i}"><i>${v.letter}.</i>${esc(v.style)}</button>`).join('');
+function show(i){cur=i;const v=FEAT[i];tb.querySelectorAll('.sht').forEach((b,j)=>b.classList.toggle('on',j===i));
+const p=document.getElementById('spost');p.dataset.k=v.k;p.dataset.title=v.title;
+const im=document.getElementById('simg');im.style.display='';im.onerror=function(){if(v.fb&&this.src.indexOf(v.fb)<0){this.src=v.fb}else{this.style.display='none'}};im.src=v.img||TH(v.k);
+const lb=document.getElementById('slabel');lb.hidden=!v.label;lb.textContent=v.label||'';
+document.getElementById('ssty').textContent=v.style;document.getElementById('stitle').textContent=v.title;document.getElementById('smeta').textContent=v.meta;
+document.getElementById('srole').textContent=v.role;document.getElementById('sstyle2').textContent=v.style;}
+tb.addEventListener('click',e=>{const b=e.target.closest('.sht');if(b)show(+b.dataset.i)});
+document.getElementById('splay').addEventListener('click',()=>openV(document.getElementById('spost')));
+show(0);})();
+// archive
+(function(){const tb=document.getElementById('ftabs'),g=document.getElementById('agrid'),lm=document.getElementById('aload');let cur='All styles',shown=12;
+const keys=['All styles',...STYLES];
+function card(v){return `<div class="pc" data-k="${v.k}" data-title="${esc(v.title)}"><div class="ph"></div><img src="${v.img||TH(v.k)}" loading="lazy" onerror="this.remove()" alt=""><div class="shade"></div>${v.label?`<span class="badge hot">${esc(v.label)}</span>`:''}<span class="play">▶</span><div class="cap"><span class="sty">${esc(v.style)}</span><b>${esc(v.title)}</b><small>${esc(v.meta)}</small></div></div>`}
+function draw(){tb.innerHTML=keys.map(k=>`<button class="tab${k===cur?' on':''}" data-k="${k}">${k}</button>`).join('');
+const L=cur==='All styles'?ARCH:ARCH.filter(v=>v.style===cur);g.innerHTML=L.slice(0,shown).map(card).join('');lm.style.display=L.length>shown?'':'none'}
+tb.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=b.dataset.k;shown=12;draw()});
+lm.addEventListener('click',()=>{shown+=12;draw()});draw();})();
+// pipeline stepper
+(function(){const l=document.getElementById('stgl'),p=document.getElementById('stgp');
+function show(i){l.querySelectorAll('.stg').forEach((b,j)=>b.classList.toggle('on',j===i));const s=STAGES[i];
+p.innerHTML=`<div class="sph"><span>Stage ${String(i+1).padStart(2,'0')} of ${String(STAGES.length).padStart(2,'0')}</span><em>${esc(s[0])}</em></div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><div class="spx"><span>What happens</span>${s[3].map(x=>`<div>→ ${esc(x)}</div>`).join('')}<div class="ok">✓ Checked before the next stage</div></div><div class="spd"><span>Stage deliverables</span><div>${s[4].map(x=>`<b>${esc(x)}</b>`).join('')}</div></div><div class="spn"><button ${i?'':'disabled'} data-d="-1">← Previous</button><button ${i<STAGES.length-1?'':'disabled'} data-d="1">Next stage →</button></div>`;p.dataset.i=i}
+l.addEventListener('click',e=>{const b=e.target.closest('.stg');if(b)show(+b.dataset.i)});
+p.addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b&&!b.disabled)show(+p.dataset.i+ +b.dataset.d)});show(0);})();
+// why
+(function(){const t=document.querySelectorAll('.wtab');function show(i){t.forEach((b,j)=>b.classList.toggle('on',j===i));const w=WHY[i];document.getElementById('wt1').textContent=w[0];document.getElementById('wt2').textContent=w[0];document.getElementById('wb').textContent=w[2];document.getElementById('wg').textContent=w[3]}
+t.forEach(b=>b.addEventListener('click',()=>show(+b.dataset.i)));show(0);
+document.querySelectorAll('.wsb').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.wsb').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('wv-ai').hidden=b.dataset.v!=='ai';document.getElementById('wv-tr').hidden=b.dataset.v!=='tr'}))})();
+// filters for skills + tools
+function filt(tabId,cards,cats,searchId){const tb=document.getElementById(tabId);let cur='All';
+tb.innerHTML=['All',...cats].map(c=>`<button class="tab${c==='All'?' on':''}" data-c="${c}">${c}</button>`).join('');
+const q=searchId?document.getElementById(searchId):null;
+function run(){const s=q?q.value.trim().toLowerCase():'';cards.forEach(el=>{const ok=(cur==='All'||el.dataset.c===cur)&&(!s||el.textContent.toLowerCase().includes(s));el.style.display=ok?'':'none'})}
+tb.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=b.dataset.c;tb.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));run()});if(q)q.addEventListener('input',run)}
+filt('stb',[...document.querySelectorAll('.sk')],["AI content creation", "Commercial creative", "Production workflow", "AI systems"],'sq');
+filt('ttb',[...document.querySelectorAll('.tl')],["AI video", "AI image", "Editing", "AI systems", "Platforms"],null);
+// copy buttons
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy);const t=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=t,1400)}));
+// player
+const modal=document.getElementById('modal'),mbox=document.getElementById('mbox'),mframe=document.getElementById('mframe');
+function openV(el){if(!el.dataset.k)return;mframe.innerHTML=`<iframe src="${PV(el.dataset.k)}" allow="autoplay; fullscreen" allowfullscreen></iframe><div class="mask" aria-hidden="true"></div>`;document.getElementById('mtitle').textContent=el.dataset.title||'Video';mbox.classList.toggle('wide',el.dataset.wide==='1');modal.classList.add('open')}
+function closeV(){modal.classList.remove('open');mframe.innerHTML=''}
+document.addEventListener('click',e=>{const p=e.target.closest('.pc');if(p)openV(p)});
+document.getElementById('mclose').addEventListener('click',closeV);
+modal.addEventListener('click',e=>{if(e.target===modal)closeV()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeV()});
+// menu
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+// deter inspecting / saving
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(e.key==='F12'||(e.ctrlKey&&e.shiftKey&&['i','j','c'].includes(k))||(e.metaKey&&e.altKey&&['i','j','c'].includes(k))||((e.ctrlKey||e.metaKey)&&['u','s'].includes(k))){e.preventDefault();e.stopPropagation()}},true);
+document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
