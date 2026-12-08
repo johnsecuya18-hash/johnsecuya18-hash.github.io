@@ -350,15 +350,208 @@
   .modal{background:rgba(4,3,5,.92)}
   .pc .shade{background:linear-gradient(180deg,rgba(7,6,8,0) 40%,rgba(7,6,8,.94))!important}
 .lmwrap{display:flex;justify-content:center;margin-top:28px}.lmore{background:transparent;color:var(--fg);border:1px solid rgba(214,183,122,.35);padding:12px 28px;border-radius:999px;font:inherit;font-size:14px;letter-spacing:.04em;cursor:pointer;transition:.2s}.lmore:hover{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04}
+
+  /* ===== PREVIEW LAYOUT (v3) ===== */
+  html,body{overflow-x:clip}main>section{overflow-x:clip}
+  .lead{color:var(--muted)!important;font-size:17px!important;max-width:640px;margin-top:14px;line-height:1.6}
+  .shead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+  .btn-t{border:1px dashed rgba(214,183,122,.35);color:var(--gold2)}
+  .btn-t:hover{border-style:solid;border-color:var(--gold)}
+  /* hero */
+  .hx{padding:150px 0 90px;overflow:hidden}
+  .hxg{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative}
+  .pills{display:flex;gap:8px;flex-wrap:wrap}
+  .pill{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:999px;border:1px solid rgba(214,183,122,.3);color:var(--gold2)}
+  .pill.live{display:inline-flex;align-items:center;gap:8px;color:var(--fg);border-color:rgba(214,183,122,.5);background:rgba(214,183,122,.06)}
+  .pill.live i{width:7px;height:7px;border-radius:50%;background:#7ee2a8;box-shadow:0 0 10px #7ee2a8;animation:pulse 2s infinite}
+  @keyframes pulse{50%{opacity:.35}}
+  .hx h1{font-size:clamp(44px,6vw,86px);font-weight:600;letter-spacing:-.045em;line-height:1;margin:26px 0 24px}
+  .hx h1 em.s{font-size:1.05em}
+  .hxp{color:var(--muted);font-size:17.5px;line-height:1.65;max-width:600px}
+  .hxp b{color:var(--fg);font-weight:600}
+  .hx .ctas{justify-content:flex-start;margin-top:32px}
+  .ticks{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;padding:0}
+  .ticks li{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;color:var(--muted);display:flex;gap:8px;align-items:center}
+  .ticks li::before{content:"✓";color:var(--gold);font-family:var(--sans);font-weight:700}
+  /* showcase */
+  .show{border:1px solid rgba(214,183,122,.28);border-radius:28px;padding:18px;background:linear-gradient(180deg,#121014,#0a090b);box-shadow:0 40px 120px -40px rgba(214,183,122,.25),inset 0 1px 0 rgba(241,226,189,.12);position:relative}
+  .shh{display:flex;justify-content:space-between;align-items:center;padding:4px 6px 14px}
+  .shh span{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .shh em{font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--dim);border:1px solid var(--line2);border-radius:999px;padding:4px 10px}
+  .stabs{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:14px;padding:4px}
+  .sht{font-size:11px;line-height:1.25;padding:8px 4px;border-radius:10px;color:var(--muted);text-align:center;transition:.2s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sht i{display:block;font-style:normal;font-family:var(--mono);font-size:10px;color:var(--dim)}
+  .sht:hover{color:var(--fg)}
+  .sht.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04}
+  .sht.on i{color:#5a4410}
+  .sbody{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px;margin-top:14px}
+  .spost{height:auto!important;aspect-ratio:9/16!important;max-width:none!important}
+  .spost .sinfo{position:absolute;left:14px;right:14px;bottom:14px;z-index:3;display:flex;flex-direction:column;gap:4px}
+  .spost .sinfo .sty{align-self:flex-start;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:999px;border:1px solid rgba(214,183,122,.45);color:var(--gold)}
+  .spost .sinfo b{font-size:16px}.spost .sinfo small{font-family:var(--mono);font-size:10.5px;color:var(--gold2);letter-spacing:.04em}
+  .sside{display:flex;flex-direction:column;gap:12px}
+  .srole{border:1px solid var(--line);border-radius:16px;padding:16px;background:rgba(255,255,255,.015);flex:1}
+  .srole span,.sfacts small{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .srole p{margin-top:10px;color:var(--fg);font-size:15px;line-height:1.6;font-family:var(--serif);font-size:19px;font-style:italic;color:#e9e2d4}
+  .sfacts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .sfacts div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+  .sfacts b{font-size:13.5px;font-weight:600}
+  .sbtn{display:inline-flex!important;justify-content:center;width:100%}
+  /* strip */
+  .strip{padding:0 0 30px}
+  .stg4{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid rgba(214,183,122,.16);border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#100e12,#0a090b)}
+  .stg4 div{padding:26px 26px;border-left:1px solid rgba(214,183,122,.12);display:flex;flex-direction:column;gap:4px}
+  .stg4 div:first-child{border-left:0}
+  .stg4 b{font-size:clamp(28px,3vw,42px);font-weight:600;letter-spacing:-.04em;background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stg4 span{color:var(--muted);font-size:14px}
+  /* archive */
+  .ftabs{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 26px}
+  .agrid .pc{height:auto!important;aspect-ratio:9/16!important;max-width:none!important}
+  .lmwrap{display:flex;justify-content:center;margin-top:30px}
+  .lmore{color:var(--fg);border:1px solid rgba(214,183,122,.35);padding:12px 28px;border-radius:999px;font-size:14px;letter-spacing:.04em;transition:.2s}
+  .lmore:hover{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04;border-color:transparent}
+  /* pipeline */
+  .wt{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+  .wt div{border:1px solid rgba(214,183,122,.13);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px;background:linear-gradient(180deg,#110f13,#0b0a0d)}
+  .wt i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:.12em}
+  .wt b{font-size:16px}.wt span{color:var(--muted);font-size:14px}
+  .pipe2{display:grid;grid-template-columns:.85fr 1.15fr;gap:16px;margin-top:16px}
+  .stgl{display:flex;flex-direction:column;gap:6px}
+  .stg{display:flex;gap:14px;align-items:center;text-align:left;padding:13px 16px;border:1px solid var(--line);border-radius:16px;transition:.2s;background:rgba(255,255,255,.01)}
+  .stg i{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--dim);width:24px}
+  .stg b{display:block;font-size:15px;font-weight:600;color:var(--muted)}
+  .stg small{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+  .stg:hover{border-color:rgba(214,183,122,.35)}
+  .stg.on{border-color:var(--gold);background:rgba(214,183,122,.06)}
+  .stg.on i{color:var(--gold)}.stg.on b{color:var(--fg)}
+  .stgp{border:1px solid rgba(214,183,122,.2);border-radius:24px;padding:30px;background:linear-gradient(180deg,#121014,#0a090b);display:flex;flex-direction:column;gap:16px;position:sticky;top:100px;align-self:start}
+  .sph{display:flex;gap:10px;align-items:center;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .sph em{font-style:normal;color:var(--dim);border:1px solid var(--line2);padding:3px 9px;border-radius:999px}
+  .stgp h3{font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.03em}
+  .stgp>p{color:var(--muted);font-size:16px;line-height:1.65}
+  .spx{border:1px solid var(--line);border-radius:14px;padding:16px;font-family:var(--mono);font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:8px;background:#08070a}
+  .spx span,.spd span{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+  .spx .ok{color:#7ee2a8}
+  .spd div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .spd b{font-size:13px;font-weight:500;padding:8px 12px;border-radius:999px;border:1px solid rgba(214,183,122,.35);color:var(--gold2)}
+  .spn{display:flex;justify-content:space-between;gap:10px;margin-top:4px}
+  .spn button{font-size:13.5px;padding:10px 16px;border-radius:999px;border:1px solid var(--line2);color:var(--fg);transition:.2s}
+  .spn button:hover:not(:disabled){border-color:var(--gold)}
+  .spn button:disabled{opacity:.3;cursor:default}
+  /* why */
+  .wsw{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line2);border-radius:999px;margin:34px 0 22px}
+  .wsb{padding:10px 18px;border-radius:999px;font-size:14px;color:var(--muted);transition:.2s}
+  .wsb.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04}
+  .wtabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .wtab{text-align:left;padding:16px 18px;border:1px solid var(--line);border-radius:16px;font-size:16px;font-weight:600;color:var(--muted);transition:.2s;display:flex;flex-direction:column;gap:4px}
+  .wtab small{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:400}
+  .wtab.on{border-color:var(--gold);color:var(--fg);background:rgba(214,183,122,.05)}
+  .wtab.on small{color:var(--gold)}
+  .wcmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  .wc{border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px;min-height:250px}
+  .wc span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+  .wc b{font-size:24px;font-weight:600;letter-spacing:-.02em}
+  .wc p{color:var(--muted);font-size:16px;line-height:1.65;flex:1}
+  .wc em{font-style:normal;font-size:13.5px;padding-top:12px;border-top:1px solid var(--line)}
+  .wc.bad{background:#0b0a0c}.wc.bad span{color:var(--dim)}.wc.bad em{color:#d98c7a}
+  .wc.good{border-color:rgba(214,183,122,.45);background:linear-gradient(180deg,rgba(214,183,122,.07),rgba(214,183,122,.01))}
+  .wc.good span{color:var(--gold)}.wc.good em{color:var(--gold2)}
+  /* skills + tools */
+  .frow{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:30px 0 0}
+  .frow .ftabs{margin:0}
+  #sq{background:#0d0c0f;border:1px solid var(--line2);border-radius:999px;padding:12px 18px;color:var(--fg);font:inherit;font-size:14px;width:min(340px,100%);outline:none}
+  #sq:focus{border-color:var(--gold)}
+  .skg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+  .sk{display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(214,183,122,.12);border-radius:16px;padding:14px 16px;background:linear-gradient(180deg,#110f13,#0b0a0d)}
+  .sk .ok{width:22px;height:22px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:11px;color:#120d04;background:linear-gradient(135deg,var(--gold2),var(--gold))}
+  .skc{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-right:8px}
+  .core{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(214,183,122,.4);border-radius:999px;padding:1px 7px}
+  .sk b{display:block;font-size:15px;font-weight:500;margin-top:6px}
+  .tlg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .tl{border:1px solid rgba(214,183,122,.12);border-radius:18px;padding:18px;background:linear-gradient(180deg,#110f13,#0b0a0d);display:flex;flex-direction:column;gap:10px;transition:.25s}
+  .tl:hover{border-color:rgba(214,183,122,.4);transform:translateY(-2px)}
+  .tlh{display:flex;align-items:center;gap:12px}
+  .tlh .mono{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:500;color:var(--gold2);border:1px solid rgba(214,183,122,.3);background:rgba(214,183,122,.06)}
+  .tlh b{font-size:16px;font-family:var(--sans);font-weight:600;letter-spacing:-.01em}
+  .tl p{color:var(--muted);font-size:14px;line-height:1.5;flex:1}
+  .tlc{align-self:flex-start;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(214,183,122,.3);border-radius:999px;padding:3px 9px}
+  /* archives */
+  .arch{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+  .ac{border:1px solid rgba(214,183,122,.15);border-radius:22px;padding:24px;background:linear-gradient(180deg,#121014,#0a090b);display:flex;flex-direction:column;gap:10px;transition:.25s}
+  .ac:hover{border-color:var(--gold);transform:translateY(-3px)}
+  .ac small{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .ac b{font-size:21px;font-weight:600;letter-spacing:-.02em}
+  .ac p{color:var(--muted);font-size:14.5px;line-height:1.55;flex:1}
+  .ac span{font-size:14px;color:var(--gold2)}
+  .bcta{margin-top:16px;border:1px solid rgba(214,183,122,.3);border-radius:22px;padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(90deg,rgba(214,183,122,.08),rgba(214,183,122,.01))}
+  .bcta b{display:block;font-size:20px;font-weight:600}.bcta span{color:var(--muted);font-size:14.5px}
+  .bcta .btn{display:inline-flex!important}
+  /* about */
+  .abg{display:grid;grid-template-columns:1.3fr .9fr;gap:48px;align-items:start}
+  .quote{font-size:clamp(32px,4vw,54px)!important}
+  .abp{color:var(--muted);font-size:16.5px;line-height:1.75;margin-top:16px;max-width:660px}
+  .abx{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+  .abx div{border-left:2px solid var(--gold);padding:4px 0 4px 16px}
+  .abx b{display:block;font-size:16px}.abx span{color:var(--muted);font-size:14px}
+  .prof{border:1px solid rgba(214,183,122,.25);border-radius:24px;padding:24px;background:linear-gradient(180deg,#121014,#0a090b);position:sticky;top:100px}
+  .avl{display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#7ee2a8;border:1px solid rgba(126,226,168,.3);border-radius:999px;padding:5px 10px}
+  .avl i{width:7px;height:7px;border-radius:50%;background:#7ee2a8;animation:pulse 2s infinite}
+  .pfn{display:block;font-size:22px;font-weight:600;margin-top:16px}
+  .pfr{color:var(--gold2);font-size:14px}
+  .prof dl{margin:18px 0 0;display:flex;flex-direction:column}
+  .prof dl div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line)}
+  .prof dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);flex:none}
+  .prof dd{margin:0;font-size:14px;text-align:right}
+  .pfq{margin-top:16px;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.45;color:#e9e2d4;border-top:1px solid var(--line);padding-top:16px}
+  /* faq */
+  .fqw{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+  .fql{display:flex;flex-direction:column;gap:10px}
+  .fq{border:1px solid rgba(214,183,122,.14);border-radius:18px;background:linear-gradient(180deg,#110f13,#0b0a0d);padding:0 20px}
+  .fq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;padding:18px 0;font-size:16.5px;font-weight:600}
+  .fq summary::-webkit-details-marker{display:none}
+  .fq summary span{font-family:var(--mono);font-size:12px;color:var(--gold);border:1px solid rgba(214,183,122,.35);border-radius:8px;width:26px;height:26px;display:grid;place-items:center;flex:none}
+  .fq summary i{margin-left:auto;font-style:normal;color:var(--gold);font-size:20px;transition:transform .25s}
+  .fq[open] summary i{transform:rotate(45deg)}
+  .fq p{color:var(--muted);font-size:15.5px;line-height:1.7;padding:0 0 20px 40px}
+  .fq[open]{border-color:rgba(214,183,122,.4)}
+  /* contact */
+  .ctg{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;text-align:left}
+  .cta .ctl h2{margin:18px 0 18px;font-size:clamp(40px,5.4vw,78px);text-align:left}
+  .ctp{color:var(--muted);font-size:17px;line-height:1.65;max-width:560px}
+  .cta .ctl .ctas{justify-content:flex-start}
+  .cta .ctl .ticks{flex-direction:column;gap:10px}
+  .ctr{border:1px solid rgba(214,183,122,.25);border-radius:24px;padding:22px;background:linear-gradient(180deg,#121014,#0a090b);display:flex;flex-direction:column;gap:10px}
+  .ctk{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+  .chn{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:14px;padding:12px 12px 12px 16px}
+  .chn div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .chn small{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+  .chn b{font-size:14.5px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .chn a,.chn button{font-size:12.5px;padding:7px 12px;border-radius:999px;border:1px solid var(--line2);color:var(--fg);transition:.2s;flex:none}
+  .chn a{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#120d04;border-color:transparent}
+  .chn button:hover{border-color:var(--gold)}
+  footer a{color:var(--gold2)}
+
+  /* versions */
+  .vgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+  .vpair{border:1px solid rgba(214,183,122,.18);border-radius:24px;padding:22px;background:linear-gradient(180deg,#121014,#0a090b);display:flex;flex-direction:column;gap:18px}
+  .vtx small{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .vtx h3{font-size:24px;font-weight:600;letter-spacing:-.02em;margin:8px 0}
+  .vtx p{color:var(--muted);font-size:15px;line-height:1.6}
+  .vcards{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative}
+  .vcards .pc{height:auto!important;aspect-ratio:9/16!important;max-width:none!important}
+  .vs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:600;color:#120d04;background:linear-gradient(135deg,var(--gold2),var(--gold));box-shadow:0 0 0 6px #0b0a0c}
+  @media (max-width:1000px){.vgrid{grid-template-columns:1fr}}
+  /* responsive */
+  @media (max-width:1100px){.hxg,.abg,.fqw,.ctg{grid-template-columns:1fr}.pipe2{grid-template-columns:1fr}.stgp,.prof{position:static}.tlg{grid-template-columns:repeat(3,1fr)}.show{max-width:640px}}
+  @media (max-width:900px){.stg4{grid-template-columns:1fr 1fr}.stg4 div:nth-child(3){border-left:0}.stg4 div:nth-child(n+3){border-top:1px solid rgba(214,183,122,.12)}.wt,.wtabs{grid-template-columns:1fr 1fr}.skg{grid-template-columns:1fr 1fr}.arch{grid-template-columns:1fr}.tlg{grid-template-columns:1fr 1fr}.stgl{flex-direction:row;overflow-x:auto;padding-bottom:6px}.stg{flex:none}}
+  @media (max-width:600px){.hx{padding:120px 0 60px}.sbody{grid-template-columns:1fr}.spost{max-width:300px!important;width:100%;margin:0 auto}.stabs{grid-template-columns:repeat(3,1fr)}.wcmp,.skg,.abx{grid-template-columns:1fr}.tlg{grid-template-columns:1fr 1fr;gap:8px}.tl{padding:14px;gap:8px}.tl p{font-size:12.5px}.tlh .mono{width:30px;height:30px;font-size:11px}.tlh b{font-size:14px}.sk{padding:11px 14px}.skc{display:none}.sk b{margin-top:2px;font-size:14px}.wtabs{grid-template-columns:1fr 1fr}.stgp{padding:22px}.agrid{grid-template-columns:1fr 1fr!important}.fq p{padding-left:0}.prof dl div{flex-direction:column;gap:4px}.prof dd{text-align:left}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
     <a class="logo" href="#top"><i></i>JOHN SECUYA</a>
-    <nav class="links" id="links">
-      <a href="#work">Work</a><a href="#results">Results</a><a href="#more">More work</a><a href="#concept">Concept</a><a href="#process">Process</a><a href="#production">Production</a><a href="#systems">Systems</a><a href="#why">Why AI</a><a href="#about">About</a>
-    </nav>
+    <nav class="links" id="links"><a href="#work">Work</a><a href="#results">Results</a><a href="#archive">Archive</a><a href="#pipeline">Pipeline</a><a href="#why">Why me</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
     <a class="btn btn-w" href="#contact">Work with me →</a>
     <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </div>
@@ -366,31 +559,40 @@
 
 <main id="top">
   <!-- HERO -->
-  <section class="hero">
-    <div class="glow" style="width:680px;height:680px;left:50%;top:-260px;margin-left:-340px;background:radial-gradient(circle,#5b3fd0,transparent 65%)"></div>
-    <div class="glow" style="width:420px;height:420px;right:-120px;top:120px;background:radial-gradient(circle,#b0418f,transparent 65%);opacity:.35"></div>
-    <div class="wrap" style="position:relative">
-      <span class="eyebrow rv">John Roderick Secuya · AI Video Specialist</span>
-      <h1 class="rv">Turn your product into AI ads <em class="s">that sell.</em></h1>
-      <p class="sub rv">I'm John. Hand me your ad script and I'll turn it into a video people stop scrolling for: a <b>cinematic AI drama</b>, a <b>Pixar-style 3D story</b>, a <b>musical song ad</b>, an <b>animated explainer</b>, a <b>realistic UGC ad</b> or a <b>video sales letter (VSL)</b>. Built for health, wellness, beauty and e-commerce brands, with Claude skills and MCP powering every step of production.</p>
-      <div class="ctas rv"><a class="btn btn-w" href="#contact">Work with me →</a><a class="btn btn-g" href="#work">See the work</a></div>
-      <div class="trust rv"><span><b>$70K+</b> ad spend on one creative</span><span><b>3M+</b> views on another</span><span><b>English &amp; Spanish</b> ads</span></div>
+  <section class="hx" id="work">
+    <div class="glow" style="width:720px;height:720px;left:-260px;top:-200px;background:radial-gradient(circle,#5b3fd0,transparent 65%)"></div>
+    <div class="wrap hxg">
+      <div class="hxl">
+        <div class="pills"><span class="pill live"><i></i>AI Video Specialist</span><span class="pill">AI UGC</span><span class="pill">VSL</span><span class="pill">Drama</span><span class="pill">Song ads</span></div>
+        <h1>Turn your product into <em class="s">AI ads that sell.</em></h1>
+        <p class="hxp">I'm <b>John Roderick Secuya</b>, a senior AI creative specialist. For two years I've made AI video ads for e-commerce, beauty, fashion, skincare and health and wellness brands: <b>realistic UGC</b>, <b>VSLs</b>, <b>cinematic drama</b>, <b>podcast ads</b>, <b>song ads</b> and <b>animated stories</b>. You get the whole production, from script breakdown to the final captioned cut, in English or Latin American Spanish.</p>
+        <div class="ctas"><a class="btn btn-w" href="#contact">Work with me →</a><a class="btn btn-g" href="#archive">Explore the archive</a><a class="btn btn-t" href="resume.pdf" target="_blank" rel="noopener">View CV ↗</a></div>
+        <ul class="ticks"><li>Hook-first, direct-response scripts</li><li>Same face, set and product in every scene</li><li>Several hooks on one body, ready to test</li></ul>
+      </div>
+      <div class="show" id="show">
+        <div class="shh"><span>✦ Featured ads</span><em>Top 6 · one per style</em></div>
+        <div class="stabs" id="stabs"></div>
+        <div class="sbody">
+          <div class="spost pc" id="spost" data-k="" data-title=""><div class="ph"></div><img id="simg" alt=""><div class="shade"></div><span class="badge hot" id="slabel" hidden></span><span class="play">▶</span><div class="sinfo"><span class="sty" id="ssty"></span><b id="stitle"></b><small id="smeta"></small></div></div>
+          <div class="sside">
+            <div class="srole"><span>My role &amp; approach</span><p id="srole"></p></div>
+            <div class="sfacts"><div><small>Format</small><b>9:16 vertical</b></div><div><small>Style</small><b id="sstyle2"></b></div></div>
+            <button class="btn btn-w sbtn" id="splay">▶ Watch the full ad</button>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="reel rv"><div class="reel-track" id="reel"></div></div>
   </section>
 
-  <!-- LIBRARY -->
-  <section id="work">
-    <div class="wrap">
-      <span class="eyebrow rv">The creative library</span>
-      <h2 class="h rv">One style, one <em class="s">best ad.</em></h2>
-      <p class="intro rv">My best ad in each style. Tap any ad to play it with sound.</p>
-      <div class="grid best6" id="grid"></div>
-      <div class="more"><a class="btn btn-g" href="https://drive.google.com/drive/folders/11Tq3K1C1LvILClAtYhhQo6u-c_OX-eq8" target="_blank" rel="noopener">See all my work ↗</a></div>
-    </div>
-  </section>
+  <!-- PROOF STRIP -->
+  <section class="strip"><div class="wrap stg4">
+    <div><b>$70,589</b><span>ad spend on one creative</span></div>
+    <div><b>3M+</b><span>views on one UGC ad</span></div>
+    <div><b>10</b><span>video ad styles</span></div>
+    <div><b>2</b><span>languages: English &amp; LatAm Spanish</span></div>
+  </div></section>
 
-  <!-- RESULTS -->
+<!-- RESULTS -->
   <section id="results">
     <div class="glow" style="width:520px;height:520px;left:-200px;top:80px;background:radial-gradient(circle,#4c34b8,transparent 65%);opacity:.35"></div>
     <div class="wrap" style="position:relative">
@@ -424,18 +626,23 @@
     </div>
   </section>
 
-  <!-- MORE WORK -->
-  <section id="more" style="padding-top:20px">
+  
+  <!-- ARCHIVE -->
+  <section id="archive">
     <div class="wrap">
-      <span class="eyebrow rv">More of my work</span>
-      <h2 class="h rv">Pick a style. <em class="s">Press play.</em></h2>
-      <div class="tabs" id="mtabs"></div>
-      <div class="grid" id="mgrid"></div>
-      <div class="lmwrap"><button class="lmore" id="mload">Load more</button></div>
+      <div class="shead">
+        <div><span class="eyebrow rv">Full video archive</span>
+        <h2 class="h rv">Every style. <em class="s">Press play.</em></h2>
+        <p class="lead rv">Drama, song ads, animation, VSLs, UGC and podcast ads. Filter by style and tap any card to watch.</p></div>
+        <a class="btn btn-g rv" href="https://drive.google.com/drive/folders/11Tq3K1C1LvILClAtYhhQo6u-c_OX-eq8" target="_blank" rel="noopener">Full Drive archive ↗</a>
+      </div>
+      <div class="ftabs rv" id="ftabs"></div>
+      <div class="grid agrid" id="agrid"></div>
+      <div class="lmwrap"><button class="lmore" id="aload">Load more</button></div>
     </div>
   </section>
 
-  <!-- CONCEPT -->
+<!-- CONCEPT -->
   <section id="concept">
     <div class="glow" style="width:520px;height:520px;right:-180px;top:60px;background:radial-gradient(circle,#4c34b8,transparent 65%);opacity:.35"></div>
     <div class="wrap" style="position:relative">
@@ -453,61 +660,71 @@
     </div>
   </section>
 
-  <!-- PROCESS -->
-  <section id="process">
+  
+  <!-- VERSIONS -->
+  <section id="versions">
     <div class="wrap">
-      <span class="eyebrow rv">How it works</span>
-      <h2 class="h rv">You send the brief. <em class="s">I handle everything else.</em></h2>
-      <div class="steps">
-        <div class="st rv">
-          <div class="n"><span>01</span><em>Brief + comms</em></div>
-          <h3>Brief + comms</h3>
-          <p>Send the product, angle and a reference ad. I break it into scripts, hooks and a scene plan.</p>
-          <div class="mock">
-            <div class="bub l"><small>Your brand</small>Need 3 hooks for our collagen launch. Ref ad attached.</div>
-            <div class="bub r"><small>John</small>On it. Scripts and scene plan by tomorrow.</div>
-          </div>
-          <span class="tool">WhatsApp · Discord · Email</span>
-        </div>
-        <div class="st rv">
-          <div class="n"><span>02</span><em>Direction + generation</em></div>
-          <h3>Direction + generation</h3>
-          <p>Characters, voices and locations are locked first, then every scene is generated shot by shot.</p>
-          <div class="mock">
-            <div class="tags"><span class="v">Character</span><span class="v">Voice</span><span class="v">Location</span><span class="v">Product</span></div>
-            <div class="tags"><span>Kling</span><span>Seedance</span><span>Higgsfield</span><span>WAN</span><span>HeyGen</span></div>
-          </div>
-          <span class="tool">Master prompt library</span>
-        </div>
-        <div class="st rv">
-          <div class="n"><span>03</span><em>Edit + hooks</em></div>
-          <h3>Edit + hooks</h3>
-          <p>Cut for pace, captioned and sound-designed, with multiple hooks so you can test what wins.</p>
-          <div class="mock tl"><div class="a">HOOK A · cut</div><div class="b">HOOK B · winner</div><div class="c">HOOK C</div></div>
-          <span class="tool">CapCut Pro</span>
-        </div>
-        <div class="st rv">
-          <div class="n"><span>04</span><em>Review</em></div>
-          <h3>Review</h3>
-          <p>Leave notes on any frame. Revisions come back fast as V2, V3, until it's ready to launch.</p>
-          <div class="mock"><div class="frame"><span class="pin"></span><span class="cm">00:04 · make the product bigger</span></div><div class="bub r" style="max-width:70%"><small>John</small>Fixed in V2 ✓</div></div>
-          <span class="tool">Google Drive · Frame review</span>
-        </div>
+      <span class="eyebrow rv">One brief, many versions</span>
+      <h2 class="h rv">Localize it. Restyle it. <em class="s">Scale it.</em></h2>
+      <p class="lead rv">My latest campaign ran across Australia, the UK and the US in drama, UGC, animation and song. Here's how one idea becomes several ads you can test.</p>
+      <div class="vgrid"><div class="vpair rv"><div class="vtx"><small>Same story, two markets</small><h3>Same story, two markets.</h3><p>Keep Me In was written once, then localized for each country: new cast, setting, slang and voice, with the same emotional beats.</p></div><div class="vcards"><div class="pc vv" data-k="Q3hSaWJYVnRQaXo5R3ItaExReVZEaF83Zkd6MFVEVHEx" data-title="Keep Me In · Australia version"><div class="ph"></div><img data-tk="Q3hSaWJYVnRQaXo5R3ItaExReVZEaF83Zkd6MFVEVHEx" alt="" loading="lazy" onerror="this.remove()"><div class="shade"></div><span class="badge hot">AU</span><span class="play">▶</span><div class="cap"><span class="sty">Australia version</span><b>Keep Me In</b><small>Watch this version</small></div></div><div class="pc vv" data-k="dkpTR2pJeDJidGhfSEotSlpzV25rT040WGlfZWFsSlcx" data-title="Keep Me In · UK version"><div class="ph"></div><img data-tk="dkpTR2pJeDJidGhfSEotSlpzV25rT040WGlfZWFsSlcx" alt="" loading="lazy" onerror="this.remove()"><div class="shade"></div><span class="badge hot">UK</span><span class="play">▶</span><div class="cap"><span class="sty">UK version</span><b>Keep Me In</b><small>Watch this version</small></div></div><span class="vs">VS</span></div></div><div class="vpair rv"><div class="vtx"><small>Same angle, two styles</small><h3>Same angle, two styles.</h3><p>Weigh-In is one winning angle made two ways: a phone-filmed UGC confession and a cinematic drama. Test both and scale the one that wins.</p></div><div class="vcards"><div class="pc vv" data-k="NHFxTk8wX0pySkxxeG83TG90Vm1CcllDcUNmWDRqRXYx" data-title="Weigh-In · Realistic AI UGC"><div class="ph"></div><img data-tk="NHFxTk8wX0pySkxxeG83TG90Vm1CcllDcUNmWDRqRXYx" alt="" loading="lazy" onerror="this.remove()"><div class="shade"></div><span class="badge hot">UGC</span><span class="play">▶</span><div class="cap"><span class="sty">Realistic AI UGC</span><b>Weigh-In</b><small>Watch this version</small></div></div><div class="pc vv" data-k="eXJrZnNGMkJNMHQtRHdXbmYtZzFTMlkyRXlFZFRUU0Ix" data-title="Weigh-In · Cinematic AI drama"><div class="ph"></div><img data-tk="eXJrZnNGMkJNMHQtRHdXbmYtZzFTMlkyRXlFZFRUU0Ix" alt="" loading="lazy" onerror="this.remove()"><div class="shade"></div><span class="badge hot">Drama</span><span class="play">▶</span><div class="cap"><span class="sty">Cinematic AI drama</span><b>Weigh-In</b><small>Watch this version</small></div></div><span class="vs">VS</span></div></div></div>
+    </div>
+  </section>
+
+  <!-- PIPELINE -->
+  <section id="pipeline">
+    <div class="wrap">
+      <span class="eyebrow rv">The production system</span>
+      <h2 class="h rv">From brief to <em class="s">launch-ready ad.</em></h2>
+      <p class="lead rv">AI video without a sales argument is just decoration. This is the repeatable system behind every ad, the same for every style. Tap a stage to see what happens and what you get.</p>
+      <div class="wt rv"><div><i>01</i><b>You send the brief</b><span>Product, audience, goal. A script if you have one.</span></div><div><i>02</i><b>I produce</b><span>Every stage below, start to finish.</span></div><div><i>03</i><b>You review</b><span>Notes on each version, revisions included.</span></div><div><i>04</i><b>You launch</b><span>Files for every hook, ready to test.</span></div></div>
+      <div class="pipe2 rv">
+        <div class="stgl" id="stgl"><button class="stg on" data-i="0"><i>01</i><span><b>Brief &amp; reference teardown</b><small>Research</small></span></button><button class="stg" data-i="1"><i>02</i><span><b>Script &amp; hook stack</b><small>Writing</small></span></button><button class="stg" data-i="2"><i>03</i><span><b>Style lock</b><small>Look</small></span></button><button class="stg" data-i="3"><i>04</i><span><b>Characters &amp; locations</b><small>Cast</small></span></button><button class="stg" data-i="4"><i>05</i><span><b>Shot list &amp; prompts</b><small>Plan</small></span></button><button class="stg" data-i="5"><i>06</i><span><b>Image &amp; video generation</b><small>Make</small></span></button><button class="stg" data-i="6"><i>07</i><span><b>Voice, lip-sync &amp; music</b><small>Sound</small></span></button><button class="stg" data-i="7"><i>08</i><span><b>Edit &amp; captions</b><small>Edit</small></span></button><button class="stg" data-i="8"><i>09</i><span><b>QA &amp; export</b><small>Deliver</small></span></button></div>
+        <div class="stgp" id="stgp"></div>
       </div>
     </div>
   </section>
 
-  <!-- PRODUCTION -->
-  <section id="production">
+  <!-- WHY -->
+  <section id="why">
     <div class="wrap">
-      <span class="eyebrow rv">Production</span>
-      <h2 class="h rv">How every ad gets made, <em class="s">step by step.</em></h2>
-      <p class="lead rv">Seven stages behind every ad, the same for every style. Nothing goes to edit until each stage is checked.</p>
-      <div class="prod"><div class="pr rv"><div class="pn"><i>01</i><span>Research</span></div><div class="pb"><h3>Brief &amp; reference teardown</h3><p>I study your product, audience and claims, then break down a winning reference ad: hook, pacing, angles and why it converts.</p><small>Output · Production brief</small></div></div><div class="pr rv"><div class="pn"><i>02</i><span>Look</span></div><div class="pb"><h3>Style lock</h3><p>I pick one look up front, like cinematic drama, Pixar 3D, claymation, UGC or animated, and lock lighting, palette and lens so every shot matches.</p><small>Output · Style frame</small></div></div><div class="pr rv"><div class="pn"><i>03</i><span>Cast</span></div><div class="pb"><h3>Characters &amp; locations</h3><p>Character sheets and location plates built as references, so the same face, outfit and set carry through every scene.</p><small>Output · Character + location sheets</small></div></div><div class="pr rv"><div class="pn"><i>04</i><span>Plan</span></div><div class="pb"><h3>Shot list &amp; prompts</h3><p>A shot direction table: shot size, angle, camera move and acting for every line, plus the B-roll, all written as generation prompts.</p><small>Output · Shot list + prompt sheet</small></div></div><div class="pr rv"><div class="pn"><i>05</i><span>Make</span></div><div class="pb"><h3>Image &amp; video generation</h3><p>Keyframes first, then clips in Kling, Seedance, Higgsfield and others. Each clip is checked for faces, hands, product and continuity, and redone if it fails.</p><small>Output · Approved clips</small></div></div><div class="pr rv"><div class="pn"><i>06</i><span>Sound</span></div><div class="pb"><h3>Voice, lip-sync &amp; music</h3><p>Voiceover or dialogue, lip-sync, an original song for song ads, plus SFX and music mixed to sit under the voice.</p><small>Output · Audio tracks</small></div></div><div class="pr rv"><div class="pn"><i>07</i><span>Deliver</span></div><div class="pb"><h3>QA &amp; export</h3><p>A final check of sound levels, captions, sync and the product shot, then export in the formats you need for Meta, TikTok and YouTube Shorts.</p><small>Output · Launch-ready files</small></div></div></div>
+      <span class="eyebrow rv">The direct-response difference</span>
+      <h2 class="h rv">Why most AI ads don't sell, <em class="s">and how I fix it.</em></h2>
+      <p class="lead rv">Anyone can generate a pretty AI clip. If nobody buys, it's expensive wallpaper. Here's what changes when the ad is built to sell.</p>
+      <div class="wsw rv"><button class="wsb on" data-v="ai">vs generic AI video</button><button class="wsb" data-v="tr">vs traditional shoot</button></div>
+      <div class="wv" id="wv-ai">
+        <div class="wtabs"><button class="wtab on" data-i="0"><small>Metric 01</small>The hook</button><button class="wtab" data-i="1"><small>Metric 02</small>The script</button><button class="wtab" data-i="2"><small>Metric 03</small>Consistency</button><button class="wtab" data-i="3"><small>Metric 04</small>Pacing &amp; CTA</button></div>
+        <div class="wcmp"><div class="wc bad"><span>Generic AI video</span><b id="wt1"></b><p id="wb"></p><em>Result: wasted spend, fast scroll-away</em></div><div class="wc good"><span>John's system</span><b id="wt2"></b><p id="wg"></p><em>Result: an ad built to hold attention and convert</em></div></div>
+      </div>
+      <div class="wv" id="wv-tr" hidden>
+        <div class="cmp"><div class="cr ch"><b></b><span class="o">Traditional shoot</span><span class="y">AI video with John</span></div><div class="cr"><b>Actors &amp; locations</b><span class="o">Casting, booking, travel and set days</span><span class="y">Consistent AI characters in any setting, no shoot day</span></div><div class="cr"><b>New hooks to test</b><span class="o">Reshoot or settle for what you have</span><span class="y">New hooks on the same body, fast</span></div><div class="cr"><b>Languages</b><span class="o">New talent or dubbing</span><span class="y">English and LatAm Spanish versions</span></div><div class="cr"><b>Styles</b><span class="o">Usually one look per crew</span><span class="y">10 styles, from drama to Pixar 3D to UGC</span></div><div class="cr"><b>Revisions</b><span class="o">Reschedule and reshoot</span><span class="y">Fix the scene and send V2</span></div><div class="cr"><b>Scaling winners</b><span class="o">Start over for each variation</span><span class="y">Reuse the characters, swap angles and hooks</span></div></div>
+      </div>
     </div>
   </section>
 
-  <!-- SYSTEMS -->
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="shead"><div><span class="eyebrow rv">Full capability roster</span>
+      <h2 class="h rv">Skills &amp; <em class="s">disciplines.</em></h2>
+      <p class="lead rv">Everything that goes into a winning AI ad: generation, direct-response creative and the production workflow that ties it together.</p></div></div>
+      <div class="frow rv"><input id="sq" type="search" placeholder="Search skills, like claymation or lip-sync" aria-label="Search skills"><div class="ftabs" id="stb"></div></div>
+      <div class="skg" id="skg"><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>Advanced prompt engineering</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>AI image &amp; video generation</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>Realistic AI UGC production</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><b>AI talking avatars &amp; influencers</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><b>AI voice integration &amp; lip-sync</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>Character &amp; scene consistency</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><b>AI animation &amp; claymation</b></div></div><div class="sk" data-c="AI content creation"><span class="ok">✓</span><div><span class="skc">AI content creation</span><span class=core>Core</span><b>Master prompt library development</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><span class=core>Core</span><b>Direct-response video ads</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><span class=core>Core</span><b>Video sales letters (VSL)</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><span class=core>Core</span><b>Cinematic AI drama ads</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>AI podcast &amp; testimonial ads</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>AI song ads</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>Product demonstrations</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>AI product visualization</b></div></div><div class="sk" data-c="Commercial creative"><span class="ok">✓</span><div><span class="skc">Commercial creative</span><b>Visual storytelling &amp; creative direction</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>Script breakdown &amp; storyboarding</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>Shot planning &amp; camera direction</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><span class=core>Core</span><b>AI image-to-video workflows</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><span class=core>Core</span><b>End-to-end AI production</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><span class=core>Core</span><b>Hook variations &amp; creative iteration</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>A-roll &amp; B-roll editing</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>Brand &amp; product consistency</b></div></div><div class="sk" data-c="Production workflow"><span class="ok">✓</span><div><span class="skc">Production workflow</span><b>Multi-platform content production</b></div></div><div class="sk" data-c="AI systems"><span class="ok">✓</span><div><span class="skc">AI systems</span><span class=core>Core</span><b>Custom Claude skills for every production step</b></div></div><div class="sk" data-c="AI systems"><span class="ok">✓</span><div><span class="skc">AI systems</span><b>MCP-connected workflow (Drive, generation, review)</b></div></div><div class="sk" data-c="AI systems"><span class="ok">✓</span><div><span class="skc">AI systems</span><span class=core>Core</span><b>Bilingual production: English &amp; LatAm Spanish</b></div></div><div class="sk" data-c="AI systems"><span class="ok">✓</span><div><span class="skc">AI systems</span><b>Reusable style templates for 10 ad styles</b></div></div></div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools">
+    <div class="wrap">
+      <div class="shead"><div><span class="eyebrow rv">Full production stack</span>
+      <h2 class="h rv">Tools &amp; <em class="s">software.</em></h2>
+      <p class="lead rv">The engines and apps in my daily workflow, and what each one is used for.</p></div></div>
+      <div class="ftabs rv" id="ttb"></div>
+      <div class="tlg" id="tlg"><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">Kl</span><b>Kling</b></div><p>Physical motion, product handling and camera moves</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">Se</span><b>Seedance</b></div><p>Cinematic scenes and multi-shot drama sequences</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">WA</span><b>WAN</b></div><p>Fast image-to-video iterations</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">Ru</span><b>Runway</b></div><p>Shot extensions, edits and motion passes</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI video"><div class="tlh"><span class="mono">He</span><b>HeyGen</b></div><p>Talking avatars and multilingual lip-sync</p><span class="tlc">AI video</span></div><div class="tl" data-c="AI image"><div class="tlh"><span class="mono">GP</span><b>GPT Image</b></div><p>Product staging and composition for keyframes</p><span class="tlc">AI image</span></div><div class="tl" data-c="AI image"><div class="tlh"><span class="mono">Na</span><b>Nano Banana</b></div><p>Character consistency and photoreal detail</p><span class="tlc">AI image</span></div><div class="tl" data-c="AI image"><div class="tlh"><span class="mono">Se</span><b>Seedream</b></div><p>Character and location sheets for animated styles</p><span class="tlc">AI image</span></div><div class="tl" data-c="AI image"><div class="tlh"><span class="mono">So</span><b>Soul</b></div><p>Realistic creator portraits for UGC</p><span class="tlc">AI image</span></div><div class="tl" data-c="Editing"><div class="tlh"><span class="mono">Ca</span><b>CapCut Pro</b></div><p>Retention edit, captions, SFX and hook versions</p><span class="tlc">Editing</span></div><div class="tl" data-c="AI systems"><div class="tlh"><span class="mono">Cl</span><b>Claude</b></div><p>Briefs, scripts and custom production skills over MCP</p><span class="tlc">AI systems</span></div><div class="tl" data-c="AI systems"><div class="tlh"><span class="mono">Ch</span><b>ChatGPT</b></div><p>Angle research and hook brainstorming</p><span class="tlc">AI systems</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Hi</span><b>Higgsfield</b></div><p>All-in-one AI video platform for cinematic motion and camera control</p><span class="tlc">Platforms</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Su</span><b>Sunra.ai</b></div><p>Image and video generation workspace</p><span class="tlc">Platforms</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Ki</span><b>Kie.ai</b></div><p>Model access for generation at scale</p><span class="tlc">Platforms</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Fi</span><b>Figma Weavy</b></div><p>Node-based visual workflows and storyboards</p><span class="tlc">Platforms</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Ar</span><b>ArgoLink</b></div><p>Production platform for AI content</p><span class="tlc">Platforms</span></div><div class="tl" data-c="Platforms"><div class="tlh"><span class="mono">Go</span><b>Google Drive</b></div><p>Project folders, versions and delivery</p><span class="tlc">Platforms</span></div></div>
+    </div>
+  </section>
+
+<!-- SYSTEMS -->
   <section id="systems">
     <div class="wrap">
       <span class="eyebrow rv">Systems</span>
@@ -525,108 +742,141 @@
           <p>I've built my own library of custom Claude skills, one for each step of making an ad. Through <b>MCP</b> (Model Context Protocol), Claude connects straight to the tools I work in. So it can read your brief, pull files from Drive, prep the generation and hand off the edit without me copying things between apps.</p>
           <div class="chipline"><span>Custom Claude skills</span><span>MCP-connected</span><span>Brief → final edit</span><span>Repeatable</span></div>
         </div>
-        <div class="sc mcp rv">
-          <span class="k">C · How the MCP pipeline runs</span>
-          <h3>From brief to launch-ready ad, step by step.</h3>
-          <div class="pipe">
-            <div class="ps"><i>01</i><b>Brief &amp; teardown</b><p>Claude reads your brief and breaks down a winning reference ad: hook, pacing, angles, what makes it sell.</p><small>Brief builder · Ad teardown</small></div>
-            <div class="ps"><i>02</i><b>Script &amp; hooks</b><p>Angles, a claims check so nothing risky gets said, then the script and a stack of hooks to test.</p><small>Script strategist · VSL builder</small></div>
-            <div class="ps"><i>03</i><b>Shots &amp; prompts</b><p>A shot list with camera, acting and B-roll for every line, written as generation prompts for the chosen style.</p><small>Camera angles · B-roll · Style skills</small></div>
-            <div class="ps"><i>04</i><b>Generate &amp; organize</b><p>Character sheets, scenes and clips are generated and saved straight to the project folder, so every version stays tracked.</p><small>Higgsfield · Sunra · Google Drive</small></div>
-            <div class="ps"><i>05</i><b>Edit, captions &amp; review</b><p>Edit sheet, hook versions on one body, word-accurate captions, then you review and leave notes frame by frame.</p><small>Video edit · Captions · Frame.io</small></div>
-          </div>
-          <div class="why">
-            <div><b>Faster turnaround</b><span>Less manual setup between steps.</span></div>
-            <div><b>Consistent quality</b><span>Every ad runs the same tested process.</span></div>
-            <div><b>More hooks to test</b><span>New hooks on one body in hours, not days.</span></div>
-          </div>
-          <div class="chipline"><span>Google Drive</span><span>Frame.io</span><span>Higgsfield</span><span>Sunra</span><span>HeyGen</span><span>Canva</span><span>Notion</span></div>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- WHY -->
-  <section id="why">
+  
+  <!-- ARCHIVES -->
+  <section id="proof">
     <div class="wrap">
-      <span class="eyebrow rv">Why AI video</span>
-      <h2 class="h rv">A full production, <em class="s">without the production day.</em></h2>
-      <div class="cmp rv">
-        <div class="cr ch"><b></b><span class="o">Traditional shoot</span><span class="y">AI video with John</span></div>
-        <div class="cr"><b>Actors &amp; locations</b><span class="o">Casting, booking, travel and set days</span><span class="y">Consistent AI characters in any setting, no shoot day</span></div><div class="cr"><b>New hooks to test</b><span class="o">Reshoot or settle for what you have</span><span class="y">New hooks on the same body, fast</span></div><div class="cr"><b>Languages</b><span class="o">New talent or dubbing</span><span class="y">English and LatAm Spanish versions</span></div><div class="cr"><b>Styles</b><span class="o">Usually one look per crew</span><span class="y">10 styles, from drama to Pixar 3D to UGC</span></div><div class="cr"><b>Revisions</b><span class="o">Reschedule and reshoot</span><span class="y">Fix the scene and send V2</span></div><div class="cr"><b>Scaling winners</b><span class="o">Start over for each variation</span><span class="y">Reuse the characters, swap angles and hooks</span></div>
+      <span class="eyebrow rv">Archives &amp; proof</span>
+      <h2 class="h rv">See everything <em class="s">for yourself.</em></h2>
+      <div class="arch">
+        <a class="ac rv" href="https://drive.google.com/drive/folders/11Tq3K1C1LvILClAtYhhQo6u-c_OX-eq8" target="_blank" rel="noopener"><small>Google Drive archive</small><b>AI video portfolio folder</b><p>Full-length exports across drama, UGC, VSL, song, animation and podcast ads.</p><span>Open the Drive ↗</span></a>
+        <a class="ac rv" href="#results"><small>Verified results</small><b>Ad spend receipt</b><p>The ad report behind $70,589 in spend on one creative, with my name on it as the editor.</p><span>See the receipt ↓</span></a>
+        <a class="ac rv" href="resume.pdf" target="_blank" rel="noopener"><small>PDF document</small><b>Resume / CV</b><p>Experience, core expertise, specializations and the full AI tool stack.</p><span>View the CV ↗</span></a>
       </div>
-      <div class="proof rv">
-        <div><b>$70K+</b><span>ad spend on one creative</span></div>
-        <div><b>3M+</b><span>views on another</span></div>
-        <div><b>10</b><span>video styles</span></div>
-        <div><b>2</b><span>languages: English &amp; LatAm Spanish</span></div>
-      </div>
+      <div class="bcta rv"><div><b>Ready to test AI ads for your brand?</b><span>Send your product and I'll suggest angles and hooks to test.</span></div><a class="btn btn-w" href="#contact">Work with me →</a></div>
     </div>
   </section>
 
   <!-- ABOUT -->
   <section id="about">
-    <div class="wrap">
-      <div class="about about-np rv">
-        <span class="eyebrow">About</span>
-        <h2 class="h">Real person. <em class="s">AI-powered output.</em></h2>
-        <div class="facts">
-          <div><small>Based in</small><b>Philippines · GMT+8</b></div>
-          <div><small>Languages</small><b>English &amp; LatAm Spanish ads</b></div>
-          <div><small>Platforms</small><b>Meta, TikTok, YouTube Shorts</b></div>
-          <div><small>Experience</small><b>2024 – present, freelance</b></div>
-        </div>
-        <div class="tools"><span>Kling</span><span>Seedance</span><span>Higgsfield</span><span>WAN</span><span>Runway</span><span>HeyGen</span><span>GPT Image</span><span>Nano Banana</span><span>Seedream</span><span>CapCut Pro</span><span>Claude</span><span>ChatGPT</span></div>
+    <div class="wrap abg">
+      <div>
+        <span class="eyebrow rv">Background &amp; approach</span>
+        <h2 class="h rv quote">“I think in <em class="s">hooks and sales</em> before I write a single prompt.”</h2>
+        <p class="rv abp">I've spent two years making AI ads for brands that run them with real budgets. In paid ads there's no partial credit: the hook holds attention and the ad sells, or the money is gone.</p>
+        <p class="rv abp">So I combine direct-response storytelling with realistic AI visuals. I build photoreal characters and keep their identity, wardrobe, setting and product the same across every scene. I use real bottle, packaging and applicator references so the product is handled right. And I keep a library of master prompts for every style, so each project starts from something already tested.</p>
+        <p class="rv abp">The result: ads that look and feel like real content, with new hooks and versions in a fraction of the time a shoot would take.</p>
+        <div class="abx rv"><div><b>Brand-safe consistency</b><span>Faces, outfits, colors and labels stay the same from cut to cut.</span></div><div><b>Testing speed</b><span>New angles and hooks without booking actors or studios.</span></div></div>
       </div>
+      <aside class="prof rv">
+        <div class="pfh"><span class="avl"><i></i>Available for projects</span></div>
+        <b class="pfn">John Roderick Secuya</b><span class="pfr">Senior AI Creative Specialist</span>
+        <dl>
+          <div><dt>Core discipline</dt><dd>AI video ads, UGC, VSLs &amp; drama</dd></div>
+          <div><dt>Video engines</dt><dd>Kling, Seedance, Higgsfield, WAN, Runway</dd></div>
+          <div><dt>Image &amp; avatars</dt><dd>Nano Banana, Seedream, GPT Image, HeyGen</dd></div>
+          <div><dt>Edit &amp; systems</dt><dd>CapCut Pro, Claude skills + MCP</dd></div>
+          <div><dt>Platforms</dt><dd>Meta, TikTok, YouTube Shorts</dd></div>
+          <div><dt>Based in</dt><dd>Philippines · GMT+8</dd></div>
+        </dl>
+        <p class="pfq">“The goal isn't to show off AI. It's to make someone stop scrolling, feel the problem and buy.”</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap fqw">
+      <div><span class="eyebrow rv">Common questions</span>
+      <h2 class="h rv">Frequently asked <em class="s">questions.</em></h2>
+      <p class="lead rv">Everything clients usually ask before we start.</p></div>
+      <div class="fql"><details class="fq rv" open><summary><span>Q</span>What do you need from me to start?<i>+</i></summary><p>Your product, your audience and what you want the ad to do. A script is great but not required: send a brief or a winning reference ad and I&#x27;ll write the script and hooks. Product photos or packaging help me match the real thing.</p></details><details class="fq rv"><summary><span>Q</span>Can we test more than one hook?<i>+</i></summary><p>Yes. Every concept can ship with several openings on the same body, so you test them side by side and scale the winner without paying for a whole new ad.</p></details><details class="fq rv"><summary><span>Q</span>How do you keep the same person and product in every scene?<i>+</i></summary><p>Before any video is made, I build character sheets, location plates and product references. Every clip is generated from those, then checked for faces, hands, labels and continuity.</p></details><details class="fq rv"><summary><span>Q</span>Which styles and languages do you make?<i>+</i></summary><p>Ten styles, including AI drama, realistic UGC, VSLs, podcast ads, song ads, Pixar-style 3D and claymation. I produce in English and Latin American Spanish.</p></details><details class="fq rv"><summary><span>Q</span>What formats do I get?<i>+</i></summary><p>Vertical 9:16 for Meta, TikTok and YouTube Shorts by default, with a version for each hook. Other sizes are available on request.</p></details><details class="fq rv"><summary><span>Q</span>How long does it take?<i>+</i></summary><p>It depends on the length and the style. A short UGC ad moves faster than a multi-scene drama or a long VSL. You get a clear timeline with the quote, before anything starts.</p></details><details class="fq rv"><summary><span>Q</span>What about revisions?<i>+</i></summary><p>You review each version and leave notes, and I revise based on your feedback and campaign needs before final delivery.</p></details></div>
     </div>
   </section>
 
   <!-- CTA -->
   <section class="cta" id="contact">
     <div class="glow" style="width:760px;height:760px;left:50%;top:-120px;margin-left:-380px;background:radial-gradient(circle,#4f36c4,transparent 65%);opacity:.45"></div>
-    <div class="wrap" style="position:relative">
-      <span class="eyebrow rv">Let's work</span>
-      <h2 class="rv">Got a product? <em class="s">I'll bring the sales.</em></h2>
-      <p class="intro rv" style="margin:0 auto">Open to AI UGC, VSLs, drama ads and full ad production for brands and agencies.</p>
-      <div class="ctas rv"><a class="btn btn-w" href="mailto:johnsecuya18@gmail.com">Email me →</a><a class="btn btn-g" href="https://wa.me/639770559761" target="_blank" rel="noopener">Message on WhatsApp</a></div>
-      <div class="contacts rv">
-        <a href="mailto:johnsecuya18@gmail.com"><small>Email</small>johnsecuya18@gmail.com</a>
-        <a href="https://wa.me/639770559761" target="_blank" rel="noopener"><small>WhatsApp</small>+63 977 055 9761</a>
-        <a href="https://discord.com/users/yuan04723" target="_blank" rel="noopener"><small>Discord</small>yuan04723</a>
-        <a href="resume.pdf" target="_blank" rel="noopener"><small>Resume</small>Download PDF ↗</a>
+    <div class="wrap ctg" style="position:relative">
+      <div class="ctl">
+        <span class="eyebrow rv">Let's work</span>
+        <h2 class="rv">Got a product? <em class="s">I'll bring the sales.</em></h2>
+        <p class="rv ctp">Whether you need a batch of AI UGC ads, fresh hooks for a tired winner or a full VSL, tell me about your product and I'll map out what to test.</p>
+        <ul class="ticks rv"><li>Angle and hook ideas for your product</li><li>The right style for your audience</li><li>A clear plan and timeline before anything starts</li></ul>
+        <div class="ctas rv"><a class="btn btn-w" href="mailto:johnsecuya18@gmail.com">Email me →</a><a class="btn btn-g" href="https://wa.me/639770559761" target="_blank" rel="noopener">Message on WhatsApp</a></div>
+      </div>
+      <div class="ctr rv">
+        <span class="ctk">Direct contact</span>
+        <div class="chn"><div><small>Email</small><b>johnsecuya18@gmail.com</b></div><a href="mailto:johnsecuya18@gmail.com">Email</a><button data-copy="johnsecuya18@gmail.com">Copy</button></div>
+        <div class="chn"><div><small>WhatsApp</small><b>+63 977 055 9761</b></div><a href="https://wa.me/639770559761" target="_blank" rel="noopener">Chat</a><button data-copy="+639770559761">Copy</button></div>
+        <div class="chn"><div><small>Discord</small><b>yuan04723</b></div><a href="https://discord.com/users/yuan04723" target="_blank" rel="noopener">Open</a><button data-copy="yuan04723">Copy</button></div>
+        <div class="chn"><div><small>Resume</small><b>CV · PDF</b></div><a href="resume.pdf" target="_blank" rel="noopener">View</a></div>
       </div>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr">2026</span> John Roderick Secuya · AI Video Specialist</span><a href="https://drive.google.com/drive/folders/11Tq3K1C1LvILClAtYhhQo6u-c_OX-eq8" target="_blank" rel="noopener">Full portfolio on Google Drive ↗</a></div></footer>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> John Roderick Secuya · AI Video Specialist</span><a href="#top">Back to top ↑</a></div></footer>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video player">
   <div class="mbox" id="mbox"><div class="mhead"><span id="mtitle">Video</span><button id="mclose" aria-label="Close">✕</button></div><div class="mframe" id="mframe"></div></div>
 </div>
+
 
 <script>
 const _d=s=>atob(s).split('').reverse().join('');
 const TH=k=>'https://drive.google.com/thumbnail?id='+_d(k)+'&sz=w720';
 const PV=k=>'https://drive.google.com/file/d/'+_d(k)+'/preview';
 document.querySelectorAll('img[data-tk]').forEach(i=>{i.src=TH(i.dataset.tk)});
-const BEST=[{"k": "WFp6VzlSWFZ0X3gtUmZpY0tVdG5fRDJJaXhZTDFEWVUx", "style": "Pixar 3D Song Ad", "title": "Pixar-Style Song Ad", "meta": "English · Animated song story", "img": "images/song-beach.jpg", "fb": ""}, {"k": "MXpqb096akJGRnNMLXFab3NmQ3ZHZ3dCOW5mTjhGa1Ex", "style": "AI Drama Film", "title": "AI Drama Film", "meta": "Cinematic story ad", "img": "", "fb": ""}, {"k": "cVowQjNNSUN2WDBHLUlKRExHUlBKMmlGdFlwdEQzYTEx", "style": "Claymation", "title": "Claymation Explainer", "meta": "Spanish · Beauty explainer", "img": "", "fb": "images/claymation-botox-2.jpg"}, {"k": "YW5YWFJNYzVlVXJFaDc0ZHIzbjFOT2JNd084aUJfekIx", "style": "VSL", "title": "The Cabin", "meta": "Greek · Iteration 6", "img": "", "fb": "", "label": "$70K+ ad spend"}, {"k": "SlZ5eEV3WGdPZ0ktMG5iQUJ0UEMtVlk4QVFmN0J3dXAx", "style": "AI Podcast Ad", "title": "AI Podcast Ad", "meta": "English · Conversation format", "img": "images/podcast.jpg", "fb": ""}, {"k": "ZjBpclhheUpXaXpCRXpmY0tmTmtDa3o4Z1h3MkhWeXQx", "style": "AI UGC Testimonial", "title": "UGC Product Testimonial", "meta": "Creator-style product review", "img": "", "fb": ""}];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function src(v){return v.img||TH(v.k)}
-function onErr(v){return v.fb?`this.onerror=null;this.src='${v.fb}'`:'this.remove()'}
-function card(v,i,showNum){
-  return `<div class="pc" data-k="${v.k}" data-title="${esc(v.title)}"><div class="ph"></div><img src="${src(v)}" onerror="${onErr(v)}" alt="${esc(v.style)}"><div class="shade"></div>${v.label?`<span class="badge hot">${esc(v.label)}</span>`:''}${showNum?`<span class="num">0${i+1}</span>`:''}<span class="play">▶</span><div class="cap"><span class="sty">${esc(v.style)}</span><b>${esc(v.title)}</b><small>${esc(v.meta)}</small></div></div>`;
-}
-document.getElementById('grid').innerHTML=BEST.map((v,i)=>card(v,i,true)).join('');
-document.getElementById('reel').innerHTML=(BEST.map((v,i)=>card(v,i,false)).join('')).repeat(3);
-const MORE={"Drama Ads": [{"k": "TUdJRHNma09aY2NWM08tR3A1Tkkzei1mSU1KS3JVSmMx", "title": "Drama: The Reunion", "meta": "English", "img": ""}, {"k": "NjZ1Z2NjMjBOdnhqMXRkNmU5Nl9yOHlQeGx3YkdKVkkx", "title": "Drama: Full Story", "meta": "English · Hook 2", "img": ""}, {"k": "TlpreUNIN0NFaVpEWFZkUUtnR256VWp0UjJKbHNaMkkx", "title": "Drama: Hook + Body", "meta": "English · Hook 1", "img": ""}, {"k": "MXpqb096akJGRnNMLXFab3NmQ3ZHZ3dCOW5mTjhGa1Ex", "title": "AI Drama Film", "meta": "Cinematic story ad", "img": ""}, {"k": "QkxURGNTZm1vendiQmtiTUNYRm9DZWtMZ2p6bGtWcTgx", "title": "Drama: The Bed Date", "meta": "English", "img": ""}, {"k": "aHgwY2ozb3BRb0xYclZYc1RHTllJRUdiaG1DUFNIbWMx", "title": "Drama: The Airport", "meta": "English", "img": ""}, {"k": "bnE4YmVPLXAzMldVeVI3U3dQcG52bFVLUV92Wjc3X0cx", "title": "AI Drama Film 01", "meta": "Cinematic story ad", "img": ""}, {"k": "eG5vQ3BzT0t6NFNQOGUyMjJpUkR6bXNhN1JjbGdKa0Mx", "title": "AI Drama Film 02", "meta": "Cinematic story ad", "img": ""}, {"k": "ckgzc21wYU1PLWNqVUZHRDZLUzdiQmh1Q1U1NnlZSzcx", "title": "AI Drama Film 03", "meta": "Cinematic story ad", "img": ""}, {"k": "Z3BBcVRUdVkxS3Z4NnNMYnlldlBydUlIcUxCTEsxUmsx", "title": "Drama: The Bed Date", "meta": "Spanish · Hook 2", "img": ""}, {"k": "aEpOMG1zNG94M1g1UjBXeUJ1NnZNdVlCaTdielpWOHkx", "title": "AI Drama Film 04", "meta": "Cinematic story ad", "img": ""}, {"k": "Q3hSaWJYVnRQaXo5R3ItaExReVZEaF83Zkd6MFVEVHEx", "title": "Drama: Keep Me In", "meta": "English · AU", "img": ""}, {"k": "dkpTR2pJeDJidGhfSEotSlpzV25rT040WGlfZWFsSlcx", "title": "Drama: Keep Me In", "meta": "English · UK", "img": ""}, {"k": "RU9EaEl2ODA1bzlkS3lyTEMybW5GaHgzeGNNVFNDeUgx", "title": "Drama: Walked In", "meta": "English · UK", "img": ""}, {"k": "ZUFUMXhhUGVoV3Ewc2hOLXFBY0IycmdPNWtOb0N4THAx", "title": "Drama: Last Call", "meta": "English · UK", "img": ""}, {"k": "NTVjLVNBMEhqTERmSWRoRWdral8tVHFkZ3NOZjRYM1Yx", "title": "Drama: Number 14", "meta": "English · UK · Mockumentary", "img": ""}, {"k": "QWZaejI1cFdLT0dDV2MwVmFRRUdnRVlQN0FCUURNU2gx", "title": "Drama: Home at Six", "meta": "English · UK · Hook 1", "img": ""}, {"k": "V2c4UU1PUDRPRG9jb2g3LURZUmgtOHJOdF9IV1cyX2kx", "title": "Drama: Home at Six", "meta": "English · UK · Hook 2", "img": ""}, {"k": "OVc2aEtpdXJnQ0k5b2pING9QREhJNUk1X2JxNl8tamUx", "title": "Drama: Didn't Recognise", "meta": "English · UK", "img": ""}, {"k": "LTFFdnJFN0w1YXVINVZucGZvSXBlZS05eEFLR2gzTFIx", "title": "Drama: The Drawer", "meta": "English · UK · Long-form", "img": ""}, {"k": "MC1SUURGRG1iR1p4cEhabjRiTDFvNzRhZU9kZEx4MTYx", "title": "Drama: Last Call", "meta": "English · UK · Version 2", "img": ""}, {"k": "Z0kyODRDTWpEcmdLdV8wVzRyRHNFU0ptZVNMYmtQWWkx", "title": "Drama: Past the Gate", "meta": "English · UK", "img": ""}, {"k": "YUN2eUs5QkhuejRwR25CSDNiSEJDQTdkMFpBcm5TODYx", "title": "Drama: You're Next", "meta": "English · UK", "img": ""}, {"k": "U2xjZjZuYjV4TmlJOTctWTlUWUJNVTRiY3FnVnZMeHUx", "title": "Drama: Bin Bag", "meta": "English · AU", "img": ""}, {"k": "eXJrZnNGMkJNMHQtRHdXbmYtZzFTMlkyRXlFZFRUU0Ix", "title": "Drama: Weigh-In", "meta": "English · UK", "img": ""}, {"k": "UU1iVlQtc3NmV2VzNU1Kd2ttc05kWjNhZ2s2WTkzbG0x", "title": "Drama: Your Photo", "meta": "English · UK", "img": ""}, {"k": "NjRWa2tiSVFuRlcxTW5CSldVODF2cTBxYTNjSGNmVHcx", "title": "Drama: Ring Fits", "meta": "English · US", "img": ""}, {"k": "R3RLTEtjeF9KNVFjaENRUmYwc200ZW95UkRUanVaR0Ux", "title": "Drama: What's Got Into Dean", "meta": "English · UK", "img": ""}], "Song Ads": [{"k": "dXNocTN2UzlIdVVxVS0xS1V5NTFtc1RaLUoyNGplYkQx", "title": "GeniusMind Song Ad", "meta": "English · 3:33 song story", "img": ""}, {"k": "SHlqRVU2SHFqSDJSc1JvNHlGdGxaZE1pbHJudlI2bkkx", "title": "Song Ad: Seoul", "meta": "English", "img": "images/song-seoul.jpg"}, {"k": "LWRzQkNoOVRlU3NBMFpXTm5GaC1oMUxNNU8xZjN3WnMx", "title": "Song Ad: The Husband", "meta": "Spanish", "img": "images/song-husband-es.jpg"}, {"k": "SVNkQjFsbUg4ejJ6LVEwRXc4bzh5eHJtYWI4cWlkYjAx", "title": "AI Song Ad", "meta": "Animated song story", "img": ""}, {"k": "UnBOX25WbXk2UGlpeGVoUlhCNk1HTE9SeGE5eXR4NVgx", "title": "Song Ad: Mistakes", "meta": "Spanish", "img": ""}, {"k": "QXg5YmwtY0lXY3ZtRjdyckM1Uk0tSkVCT1k5T2NXQW8x", "title": "Song Ad: The Check Song", "meta": "English · AU", "img": ""}], "Animations": [{"k": "cVowQjNNSUN2WDBHLUlKRExHUlBKMmlGdFlwdEQzYTEx", "title": "Claymation Explainer", "meta": "Spanish · Claymation", "img": ""}, {"k": "Q1dXbVlBZjRNbVdnelNSTjhBQ2FwUGFKdkVRU0tELXIx", "title": "Pixar-Style Animation", "meta": "Pixar 3D", "img": ""}, {"k": "ZFZORTZOQWdPNGE0TWV4VkRwUEx1cl81NS1jNnNDeHgx", "title": "Pixar-Style Health Ad", "meta": "English · Pixar 3D", "img": "images/pixar-mirror.jpg"}, {"k": "NGYwckI1eE5uZTU2X0VlNkhibHF5UUM2WFQxTmF6cTYx", "title": "Pixar-Style Mascot Ad", "meta": "English · Pixar 3D", "img": "images/pixar-salt.jpg"}, {"k": "R3hjc250Qk9rTjJfOVlWelIyTC1RcGtWdlBTclZtXzEx", "title": "Skeleton Explainer", "meta": "English · 3D x-ray", "img": "images/skeleton-coffee.jpg"}, {"k": "V2hHWHpxVGU0QXpEQUlVb1NMRW04ZUQyNU5aa2xxc2Ux", "title": "Animated Product Ad", "meta": "3D animation", "img": ""}, {"k": "VDh1aWtyS3d2dTU2cW9KVFVvSmFCWm5iXzJJX0NVTVIx", "title": "Animation: No Pump Creek", "meta": "English · AU · 2D Storybook", "img": ""}, {"k": "cThvVmhldHBjSWdORTFoa01jZWFnN1l5UlhJTDR1MV8x", "title": "Animation: No Boss", "meta": "English · AU · Pixar 3D", "img": ""}, {"k": "bjlVTFpyNWJfWU1teGpsRW13OENDaWY3OWVfNDZndDgx", "title": "Animation: It's Me Mate", "meta": "English · AU · 2D Explainer", "img": ""}, {"k": "WDJwQzRscHY4WkZaU2poLUxBbGNDUWdCZkYwYjB2RW4x", "title": "Animation: Fluid Talks", "meta": "English · AU · Pixar 3D", "img": ""}, {"k": "NjBqMTFvMHVaaXUxV3QxeUpfdlVSOXdVR1JnWXhIMjMx", "title": "Animation: One Mould", "meta": "English · UK · Claymation", "img": ""}, {"k": "dVZ6YnF0WjY3cDZ4ellpbF9Md3RDVmVXb0Z3U0xLUWox", "title": "Animation: Stickers", "meta": "English · UK · Pixar 3D", "img": ""}, {"k": "d2ZURHhwUFBzVlo0Y1l3SENBZUtkME1uRzNDWkhEMkox", "title": "Animation: Didn't Know", "meta": "English · AU · Pixar 3D", "img": ""}, {"k": "RGl2LVlxaHpDZ1AxaWFGdENaNmVMM1VjVlZMbGlXQ1Ux", "title": "Animation: Gravity", "meta": "English · UK · Pixar 3D Drama", "img": ""}, {"k": "elhNTDlFakhBU28tQy1ZcUE1eFE5SlBxTVYzTC0wWC0x", "title": "Animation: Marshmallow", "meta": "English · US · Claymation", "img": ""}, {"k": "dDBkS1E2YlNkT1lIdDZETUtydDZxZ3lZR1VocjMwWnAx", "title": "Animation: Hair Tie", "meta": "English · AU · Pixar 3D", "img": ""}], "VSL": [{"k": "dFBuMDlVZ1I2c0E0ckwwd0xVeG0zR0wzVXBVRFZGUVQx", "title": "Video Sales Letter 01", "meta": "Direct response", "img": ""}, {"k": "azdXSHhwLXV1dUJzWkJJOTFLZUF5MUx1cXI5Q1BYUm0x", "title": "High-Performing VSL", "meta": "Top performer", "img": ""}, {"k": "U3Y1ejZQVFhMOXRhRXFkX2JvUHZqTU5BSjlQSkJHTVcx", "title": "Video Sales Letter 02", "meta": "Direct response", "img": ""}, {"k": "LVA1ZnJYSFdRcjlhbE5wb0o5T1ZRdWtVWlNlOXloYzUx", "title": "Spanish VSL", "meta": "Spanish · Beauty", "img": "images/vsl-mirror-es.jpg"}, {"k": "UUlKN3ExS2lSRjNhR0VIbzh5NXFDUjdnY0NUcFF2SVYx", "title": "Video Sales Letter 03", "meta": "Direct response", "img": ""}], "UGC": [{"k": "Q1JfMHRVd29ZWmFaM0kyMDZsUGRNaTY2NU1QOFY1eGwx", "title": "UGC: Wellness Trend", "meta": "English", "img": "images/ugc-lymphatic.jpg"}, {"k": "YTFDLVc3R3RzMkpiR0huMHZna21qNGpCcWw1dXBjS0Ex", "title": "Realistic AI UGC 01", "meta": "Creator testimonial", "img": ""}, {"k": "bG85X29wSnMzUDNXdl9zU3JHWmgyWjhXbTJ1ZEpFcmIx", "title": "UGC: Audience Q&A", "meta": "English", "img": "images/ugc-audience.jpg"}, {"k": "Q3NJX0lOLTB0Yk92V0dEYllUcGg1a1RDT0RJSUdVZ2wx", "title": "Realistic AI UGC 02", "meta": "Creator clip", "img": ""}, {"k": "NzdRRjNnT3Ytd3d3cmVUU2V5NmIxdEtFOS10OG1EaGox", "title": "UGC: Post-Workout", "meta": "English", "img": "images/ugc-gym.jpg"}, {"k": "ODhGOFJuRTJGWUk2cl9DS0Zjc1Y1RGU2VzJocVJDTVQx", "title": "Realistic AI UGC 03", "meta": "Creator clip", "img": ""}, {"k": "bXFyb3JvUkFfcjI1U1FiakNqdVdTaGFzc3Q1bGk5ekQx", "title": "UGC: Gym Selfie", "meta": "English", "img": "images/ugc-gym-2.jpg"}, {"k": "X2FTNVNzcDQ0NHE0VHJXZ3diMjBOdVdGWTIxZTZ3b1Ex", "title": "UGC: Before & After", "meta": "Skincare", "img": "images/ugc-puffy-face.jpg"}, {"k": "dktlRC1oN0RjY3hIcDNWalVLaC11WmRQSjYzZlRQMUIx", "title": "UGC: Not the Beer", "meta": "English · AU", "img": ""}, {"k": "b1NzbC1QYU0xbWpPeVJMR2l3ak1SUG9uLUQ1TzJCYWMx", "title": "UGC: Look Like Me", "meta": "English · UK", "img": ""}, {"k": "dUNHbTFmMVJ5ZTU4V09GRTVhNHpkN1pTUkcxeEdBdk8x", "title": "UGC: Won't Do", "meta": "English · UK", "img": ""}, {"k": "S2Nja3RtS2lmeEw1V01uV2txZzRxMzhWUHFOdTdLbUEx", "title": "UGC: Sunday Couch", "meta": "English · AU", "img": ""}, {"k": "aHk0bTljNGIzeUlfcGJZakhlSXNXa3htUUJqTDZBS3Mx", "title": "UGC: Mum's Afternoons", "meta": "English · UK", "img": ""}, {"k": "LVdDSG5ZRVFtdVZnWi1UZHlhM0Q0WE04dWZYMHVvTHcx", "title": "UGC: Not Lazy", "meta": "English · UK", "img": ""}, {"k": "bkhLM1BTMEtWV1BKek42d0U4SGhRT291eV9zZ2hvRzAx", "title": "UGC: On My Feet", "meta": "English · AU", "img": ""}, {"k": "aXU3WXBWMTJUc0Z0aG0zcU85R0RBZjd3elRORnZIVWUx", "title": "UGC: Dunny Stop", "meta": "English · AU", "img": ""}, {"k": "NHFxTk8wX0pySkxxeG83TG90Vm1CcllDcUNmWDRqRXYx", "title": "UGC: Weigh-In", "meta": "English · UK", "img": ""}, {"k": "X0o2QndHWUR0RlRJSEZ1LUVTV3ZEaWZBMkFZZTNsQXIx", "title": "UGC: Get Home", "meta": "English · AU", "img": ""}, {"k": "VXlVNkY2ejhXOVBLak5xQ2E5bDJjVmpsdnFlTE42MjIx", "title": "UGC: Pick-Up Jeans", "meta": "English · UK", "img": ""}, {"k": "a0tSQ0ZpUU5IUEIyUmZ4Vno0Ykh6UjhGSTZDYU9ITFQx", "title": "UGC: Can't Get Up", "meta": "English · AU", "img": ""}, {"k": "VWUzQWY1ZVhZenZvaDVTbFpyVHlLLVNablozOVB2WXox", "title": "UGC: The Door", "meta": "English · UK", "img": ""}, {"k": "MDU4djNtWTBTUmJFZnpWczcyVTFuUFBuaGdrVlRXdG4x", "title": "UGC: Yes or No", "meta": "English · AU", "img": ""}, {"k": "U2RNTFR2UUF2YTZ2VGNNQUk4dDdhbFZ5UUsyZWVWLTQx", "title": "UGC: Does It Work?", "meta": "English · AU", "img": ""}, {"k": "YkpkRWF5R3Z3dF94Zmk4YmNmeXcyenQtY0E1UGlucDMx", "title": "UGC: Comfy Pants", "meta": "English · AU", "img": ""}], "Podcast": [{"k": "a3BHTFRZeFcycXlUbHVxVllJLURxUno0Mmdjc0VIS3Qx", "title": "AI Podcast Ad 02", "meta": "Conversation format", "img": ""}]};
-(function(){const tabs=document.getElementById('mtabs'),g=document.getElementById('mgrid'),keys=Object.keys(MORE);let cur=keys[0],shown=12;const lm=document.getElementById('mload');lm.addEventListener('click',()=>{shown+=12;draw()});
-function mcard(v,style){return `<div class="pc" data-k="${v.k}" data-title="${esc(v.title)}"><div class="ph"></div><img src="${v.img||TH(v.k)}" loading="lazy" onerror="this.remove()" alt=""><div class="shade"></div><span class="play">▶</span><div class="cap"><span class="sty">${esc(style)}</span><b>${esc(v.title)}</b><small>${esc(v.meta)}</small></div></div>`}
-function draw(){tabs.innerHTML=keys.map(k=>`<button class="tab${k===cur?' on':''}" data-k="${k}">${k}</button>`).join('');const L=MORE[cur];g.innerHTML=L.slice(0,shown).map(v=>mcard(v,cur)).join('');lm.style.display=L.length>shown?'':'none'}
-tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=b.dataset.k;shown=12;draw()});draw();})();
+const FEAT=[{"k": "WFp6VzlSWFZ0X3gtUmZpY0tVdG5fRDJJaXhZTDFEWVUx", "style": "Pixar 3D Song Ad", "title": "Pixar-Style Song Ad", "meta": "English · Animated song story", "img": "images/song-beach.jpg", "fb": "", "letter": "A", "role": "Original song story in Pixar-style 3D. I built the characters, timed every scene to the lyrics and cut it to the beat."}, {"k": "MXpqb096akJGRnNMLXFab3NmQ3ZHZ3dCOW5mTjhGa1Ex", "style": "AI Drama Film", "title": "AI Drama Film", "meta": "Cinematic story ad", "img": "", "fb": "", "letter": "B", "role": "Cinematic drama with one consistent cast across every scene, written dialogue, lip-sync and a story that lands on the product."}, {"k": "cVowQjNNSUN2WDBHLUlKRExHUlBKMmlGdFlwdEQzYTEx", "style": "Claymation", "title": "Claymation Explainer", "meta": "Spanish · Beauty explainer", "img": "", "fb": "images/claymation-botox-2.jpg", "letter": "C", "role": "Spanish beauty explainer in a handmade claymation look. Same characters and set from the first frame to the last."}, {"k": "YW5YWFJNYzVlVXJFaDc0ZHIzbjFOT2JNd084aUJfekIx", "style": "VSL", "title": "The Cabin", "meta": "Greek · Iteration 6", "img": "", "fb": "", "label": "$70K+ ad spend", "letter": "D", "role": "Greek-language VSL, iteration 6. One of the creatives behind $70,589 in ad spend, proof it holds up when the budget scales."}, {"k": "SlZ5eEV3WGdPZ0ktMG5iQUJ0UEMtVlk4QVFmN0J3dXAx", "style": "AI Podcast Ad", "title": "AI Podcast Ad", "meta": "English · Conversation format", "img": "images/podcast.jpg", "fb": "", "letter": "E", "role": "Two-host podcast-style ad. Natural conversation, synced voices and the product worked into the talk, not bolted on."}, {"k": "ZjBpclhheUpXaXpCRXpmY0tmTmtDa3o4Z1h3MkhWeXQx", "style": "AI UGC Testimonial", "title": "UGC Product Testimonial", "meta": "Creator-style product review", "img": "", "fb": "", "letter": "F", "role": "Realistic AI UGC that looks phone-filmed: believable creator, real product handling and a hook in the first seconds."}], ARCH=[{"k": "WFp6VzlSWFZ0X3gtUmZpY0tVdG5fRDJJaXhZTDFEWVUx", "title": "Pixar-Style Song Ad", "meta": "English · Animated song story", "img": "images/song-beach.jpg", "style": "Song Ads", "label": ""}, {"k": "MXpqb096akJGRnNMLXFab3NmQ3ZHZ3dCOW5mTjhGa1Ex", "title": "AI Drama Film", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads", "label": ""}, {"k": "cVowQjNNSUN2WDBHLUlKRExHUlBKMmlGdFlwdEQzYTEx", "title": "Claymation Explainer", "meta": "Spanish · Beauty explainer", "img": "images/claymation-botox-2.jpg", "style": "Animations", "label": ""}, {"k": "YW5YWFJNYzVlVXJFaDc0ZHIzbjFOT2JNd084aUJfekIx", "title": "The Cabin", "meta": "Greek · Iteration 6", "img": "", "style": "VSL", "label": "$70K+ ad spend"}, {"k": "SlZ5eEV3WGdPZ0ktMG5iQUJ0UEMtVlk4QVFmN0J3dXAx", "title": "AI Podcast Ad", "meta": "English · Conversation format", "img": "images/podcast.jpg", "style": "Podcast", "label": ""}, {"k": "ZjBpclhheUpXaXpCRXpmY0tmTmtDa3o4Z1h3MkhWeXQx", "title": "UGC Product Testimonial", "meta": "Creator-style product review", "img": "", "style": "UGC", "label": ""}, {"k": "TUdJRHNma09aY2NWM08tR3A1Tkkzei1mSU1KS3JVSmMx", "title": "Drama: The Reunion", "meta": "English", "img": "", "style": "Drama Ads"}, {"k": "NjZ1Z2NjMjBOdnhqMXRkNmU5Nl9yOHlQeGx3YkdKVkkx", "title": "Drama: Full Story", "meta": "English · Hook 2", "img": "", "style": "Drama Ads"}, {"k": "TlpreUNIN0NFaVpEWFZkUUtnR256VWp0UjJKbHNaMkkx", "title": "Drama: Hook + Body", "meta": "English · Hook 1", "img": "", "style": "Drama Ads"}, {"k": "QkxURGNTZm1vendiQmtiTUNYRm9DZWtMZ2p6bGtWcTgx", "title": "Drama: The Bed Date", "meta": "English", "img": "", "style": "Drama Ads"}, {"k": "aHgwY2ozb3BRb0xYclZYc1RHTllJRUdiaG1DUFNIbWMx", "title": "Drama: The Airport", "meta": "English", "img": "", "style": "Drama Ads"}, {"k": "bnE4YmVPLXAzMldVeVI3U3dQcG52bFVLUV92Wjc3X0cx", "title": "AI Drama Film 01", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads"}, {"k": "eG5vQ3BzT0t6NFNQOGUyMjJpUkR6bXNhN1JjbGdKa0Mx", "title": "AI Drama Film 02", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads"}, {"k": "ckgzc21wYU1PLWNqVUZHRDZLUzdiQmh1Q1U1NnlZSzcx", "title": "AI Drama Film 03", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads"}, {"k": "Z3BBcVRUdVkxS3Z4NnNMYnlldlBydUlIcUxCTEsxUmsx", "title": "Drama: The Bed Date", "meta": "Spanish · Hook 2", "img": "", "style": "Drama Ads"}, {"k": "aEpOMG1zNG94M1g1UjBXeUJ1NnZNdVlCaTdielpWOHkx", "title": "AI Drama Film 04", "meta": "Cinematic story ad", "img": "", "style": "Drama Ads"}, {"k": "Q3hSaWJYVnRQaXo5R3ItaExReVZEaF83Zkd6MFVEVHEx", "title": "Drama: Keep Me In", "meta": "English · AU", "img": "", "style": "Drama Ads"}, {"k": "dkpTR2pJeDJidGhfSEotSlpzV25rT040WGlfZWFsSlcx", "title": "Drama: Keep Me In", "meta": "English · UK", "img": "", "style": "Drama Ads"}, {"k": "RU9EaEl2ODA1bzlkS3lyTEMybW5GaHgzeGNNVFNDeUgx", "title": "Drama: Walked In", "meta": "English · UK", "img": "", "style": "Drama Ads"}, {"k": "ZUFUMXhhUGVoV3Ewc2hOLXFBY0IycmdPNWtOb0N4THAx", "title": "Drama: Last Call", "meta": "English · UK", "img": "", "style": "Drama Ads"}, {"k": "NTVjLVNBMEhqTERmSWRoRWdral8tVHFkZ3NOZjRYM1Yx", "title": "Drama: Number 14", "meta": "English · UK · Mockumentary", "img": "", "style": "Drama Ads"}, {"k": "QWZaejI1cFdLT0dDV2MwVmFRRUdnRVlQN0FCUURNU2gx", "title": "Drama: Home at Six", "meta": "English · UK · Hook 1", "img": "", "style": "Drama Ads"}, {"k": "V2c4UU1PUDRPRG9jb2g3LURZUmgtOHJOdF9IV1cyX2kx", "title": "Drama: Home at Six", "meta": "English · UK · Hook 2", "img": "", "style": "Drama Ads"}, {"k": "OVc2aEtpdXJnQ0k5b2pING9QREhJNUk1X2JxNl8tamUx", "title": "Drama: Didn't Recognise", "meta": "English · UK", "img": "", "style": "Drama Ads"}, {"k": "LTFFdnJFN0w1YXVINVZucGZvSXBlZS05eEFLR2gzTFIx", "title": "Drama: The Drawer", "meta": "English · UK · Long-form", "img": "", "style": "Drama Ads"}, {"k": "MC1SUURGRG1iR1p4cEhabjRiTDFvNzRhZU9kZEx4MTYx", "title": "Drama: Last Call", "meta": "English · UK · Version 2", "img": "", "style": "Drama Ads"}, {"k": "Z0kyODRDTWpEcmdLdV8wVzRyRHNFU0ptZVNMYmtQWWkx", "title": "Drama: Past the Gate", "meta": "English · UK", "img": "", "style": "Drama Ads"}, {"k": "YUN2eUs5QkhuejRwR25CSDNiSEJDQTdkMFpBcm5TODYx", "title": "Drama: You're Next", "meta": "English · UK", "img": "", "style": "Drama Ads"}, {"k": "U2xjZjZuYjV4TmlJOTctWTlUWUJNVTRiY3FnVnZMeHUx", "title": "Drama: Bin Bag", "meta": "English · AU", "img": "", "style": "Drama Ads"}, {"k": "eXJrZnNGMkJNMHQtRHdXbmYtZzFTMlkyRXlFZFRUU0Ix", "title": "Drama: Weigh-In", "meta": "English · UK", "img": "", "style": "Drama Ads"}, {"k": "UU1iVlQtc3NmV2VzNU1Kd2ttc05kWjNhZ2s2WTkzbG0x", "title": "Drama: Your Photo", "meta": "English · UK", "img": "", "style": "Drama Ads"}, {"k": "NjRWa2tiSVFuRlcxTW5CSldVODF2cTBxYTNjSGNmVHcx", "title": "Drama: Ring Fits", "meta": "English · US", "img": "", "style": "Drama Ads"}, {"k": "R3RLTEtjeF9KNVFjaENRUmYwc200ZW95UkRUanVaR0Ux", "title": "Drama: What's Got Into Dean", "meta": "English · UK", "img": "", "style": "Drama Ads"}, {"k": "dXNocTN2UzlIdVVxVS0xS1V5NTFtc1RaLUoyNGplYkQx", "title": "GeniusMind Song Ad", "meta": "English · 3:33 song story", "img": "", "style": "Song Ads"}, {"k": "SHlqRVU2SHFqSDJSc1JvNHlGdGxaZE1pbHJudlI2bkkx", "title": "Song Ad: Seoul", "meta": "English", "img": "images/song-seoul.jpg", "style": "Song Ads"}, {"k": "LWRzQkNoOVRlU3NBMFpXTm5GaC1oMUxNNU8xZjN3WnMx", "title": "Song Ad: The Husband", "meta": "Spanish", "img": "images/song-husband-es.jpg", "style": "Song Ads"}, {"k": "SVNkQjFsbUg4ejJ6LVEwRXc4bzh5eHJtYWI4cWlkYjAx", "title": "AI Song Ad", "meta": "Animated song story", "img": "", "style": "Song Ads"}, {"k": "UnBOX25WbXk2UGlpeGVoUlhCNk1HTE9SeGE5eXR4NVgx", "title": "Song Ad: Mistakes", "meta": "Spanish", "img": "", "style": "Song Ads"}, {"k": "QXg5YmwtY0lXY3ZtRjdyckM1Uk0tSkVCT1k5T2NXQW8x", "title": "Song Ad: The Check Song", "meta": "English · AU", "img": "", "style": "Song Ads"}, {"k": "Q1dXbVlBZjRNbVdnelNSTjhBQ2FwUGFKdkVRU0tELXIx", "title": "Pixar-Style Animation", "meta": "Pixar 3D", "img": "", "style": "Animations"}, {"k": "ZFZORTZOQWdPNGE0TWV4VkRwUEx1cl81NS1jNnNDeHgx", "title": "Pixar-Style Health Ad", "meta": "English · Pixar 3D", "img": "images/pixar-mirror.jpg", "style": "Animations"}, {"k": "NGYwckI1eE5uZTU2X0VlNkhibHF5UUM2WFQxTmF6cTYx", "title": "Pixar-Style Mascot Ad", "meta": "English · Pixar 3D", "img": "images/pixar-salt.jpg", "style": "Animations"}, {"k": "R3hjc250Qk9rTjJfOVlWelIyTC1RcGtWdlBTclZtXzEx", "title": "Skeleton Explainer", "meta": "English · 3D x-ray", "img": "images/skeleton-coffee.jpg", "style": "Animations"}, {"k": "V2hHWHpxVGU0QXpEQUlVb1NMRW04ZUQyNU5aa2xxc2Ux", "title": "Animated Product Ad", "meta": "3D animation", "img": "", "style": "Animations"}, {"k": "VDh1aWtyS3d2dTU2cW9KVFVvSmFCWm5iXzJJX0NVTVIx", "title": "Animation: No Pump Creek", "meta": "English · AU · 2D Storybook", "img": "", "style": "Animations"}, {"k": "cThvVmhldHBjSWdORTFoa01jZWFnN1l5UlhJTDR1MV8x", "title": "Animation: No Boss", "meta": "English · AU · Pixar 3D", "img": "", "style": "Animations"}, {"k": "bjlVTFpyNWJfWU1teGpsRW13OENDaWY3OWVfNDZndDgx", "title": "Animation: It's Me Mate", "meta": "English · AU · 2D Explainer", "img": "", "style": "Animations"}, {"k": "WDJwQzRscHY4WkZaU2poLUxBbGNDUWdCZkYwYjB2RW4x", "title": "Animation: Fluid Talks", "meta": "English · AU · Pixar 3D", "img": "", "style": "Animations"}, {"k": "NjBqMTFvMHVaaXUxV3QxeUpfdlVSOXdVR1JnWXhIMjMx", "title": "Animation: One Mould", "meta": "English · UK · Claymation", "img": "", "style": "Animations"}, {"k": "dVZ6YnF0WjY3cDZ4ellpbF9Md3RDVmVXb0Z3U0xLUWox", "title": "Animation: Stickers", "meta": "English · UK · Pixar 3D", "img": "", "style": "Animations"}, {"k": "d2ZURHhwUFBzVlo0Y1l3SENBZUtkME1uRzNDWkhEMkox", "title": "Animation: Didn't Know", "meta": "English · AU · Pixar 3D", "img": "", "style": "Animations"}, {"k": "RGl2LVlxaHpDZ1AxaWFGdENaNmVMM1VjVlZMbGlXQ1Ux", "title": "Animation: Gravity", "meta": "English · UK · Pixar 3D Drama", "img": "", "style": "Animations"}, {"k": "elhNTDlFakhBU28tQy1ZcUE1eFE5SlBxTVYzTC0wWC0x", "title": "Animation: Marshmallow", "meta": "English · US · Claymation", "img": "", "style": "Animations"}, {"k": "dDBkS1E2YlNkT1lIdDZETUtydDZxZ3lZR1VocjMwWnAx", "title": "Animation: Hair Tie", "meta": "English · AU · Pixar 3D", "img": "", "style": "Animations"}, {"k": "dFBuMDlVZ1I2c0E0ckwwd0xVeG0zR0wzVXBVRFZGUVQx", "title": "Video Sales Letter 01", "meta": "Direct response", "img": "", "style": "VSL"}, {"k": "azdXSHhwLXV1dUJzWkJJOTFLZUF5MUx1cXI5Q1BYUm0x", "title": "High-Performing VSL", "meta": "Top performer", "img": "", "style": "VSL"}, {"k": "U3Y1ejZQVFhMOXRhRXFkX2JvUHZqTU5BSjlQSkJHTVcx", "title": "Video Sales Letter 02", "meta": "Direct response", "img": "", "style": "VSL"}, {"k": "LVA1ZnJYSFdRcjlhbE5wb0o5T1ZRdWtVWlNlOXloYzUx", "title": "Spanish VSL", "meta": "Spanish · Beauty", "img": "images/vsl-mirror-es.jpg", "style": "VSL"}, {"k": "UUlKN3ExS2lSRjNhR0VIbzh5NXFDUjdnY0NUcFF2SVYx", "title": "Video Sales Letter 03", "meta": "Direct response", "img": "", "style": "VSL"}, {"k": "Q1JfMHRVd29ZWmFaM0kyMDZsUGRNaTY2NU1QOFY1eGwx", "title": "UGC: Wellness Trend", "meta": "English", "img": "images/ugc-lymphatic.jpg", "style": "UGC"}, {"k": "YTFDLVc3R3RzMkpiR0huMHZna21qNGpCcWw1dXBjS0Ex", "title": "Realistic AI UGC 01", "meta": "Creator testimonial", "img": "", "style": "UGC"}, {"k": "bG85X29wSnMzUDNXdl9zU3JHWmgyWjhXbTJ1ZEpFcmIx", "title": "UGC: Audience Q&A", "meta": "English", "img": "images/ugc-audience.jpg", "style": "UGC"}, {"k": "Q3NJX0lOLTB0Yk92V0dEYllUcGg1a1RDT0RJSUdVZ2wx", "title": "Realistic AI UGC 02", "meta": "Creator clip", "img": "", "style": "UGC"}, {"k": "NzdRRjNnT3Ytd3d3cmVUU2V5NmIxdEtFOS10OG1EaGox", "title": "UGC: Post-Workout", "meta": "English", "img": "images/ugc-gym.jpg", "style": "UGC"}, {"k": "ODhGOFJuRTJGWUk2cl9DS0Zjc1Y1RGU2VzJocVJDTVQx", "title": "Realistic AI UGC 03", "meta": "Creator clip", "img": "", "style": "UGC"}, {"k": "bXFyb3JvUkFfcjI1U1FiakNqdVdTaGFzc3Q1bGk5ekQx", "title": "UGC: Gym Selfie", "meta": "English", "img": "images/ugc-gym-2.jpg", "style": "UGC"}, {"k": "X2FTNVNzcDQ0NHE0VHJXZ3diMjBOdVdGWTIxZTZ3b1Ex", "title": "UGC: Before & After", "meta": "Skincare", "img": "images/ugc-puffy-face.jpg", "style": "UGC"}, {"k": "dktlRC1oN0RjY3hIcDNWalVLaC11WmRQSjYzZlRQMUIx", "title": "UGC: Not the Beer", "meta": "English · AU", "img": "", "style": "UGC"}, {"k": "b1NzbC1QYU0xbWpPeVJMR2l3ak1SUG9uLUQ1TzJCYWMx", "title": "UGC: Look Like Me", "meta": "English · UK", "img": "", "style": "UGC"}, {"k": "dUNHbTFmMVJ5ZTU4V09GRTVhNHpkN1pTUkcxeEdBdk8x", "title": "UGC: Won't Do", "meta": "English · UK", "img": "", "style": "UGC"}, {"k": "S2Nja3RtS2lmeEw1V01uV2txZzRxMzhWUHFOdTdLbUEx", "title": "UGC: Sunday Couch", "meta": "English · AU", "img": "", "style": "UGC"}, {"k": "aHk0bTljNGIzeUlfcGJZakhlSXNXa3htUUJqTDZBS3Mx", "title": "UGC: Mum's Afternoons", "meta": "English · UK", "img": "", "style": "UGC"}, {"k": "LVdDSG5ZRVFtdVZnWi1UZHlhM0Q0WE04dWZYMHVvTHcx", "title": "UGC: Not Lazy", "meta": "English · UK", "img": "", "style": "UGC"}, {"k": "bkhLM1BTMEtWV1BKek42d0U4SGhRT291eV9zZ2hvRzAx", "title": "UGC: On My Feet", "meta": "English · AU", "img": "", "style": "UGC"}, {"k": "aXU3WXBWMTJUc0Z0aG0zcU85R0RBZjd3elRORnZIVWUx", "title": "UGC: Dunny Stop", "meta": "English · AU", "img": "", "style": "UGC"}, {"k": "NHFxTk8wX0pySkxxeG83TG90Vm1CcllDcUNmWDRqRXYx", "title": "UGC: Weigh-In", "meta": "English · UK", "img": "", "style": "UGC"}, {"k": "X0o2QndHWUR0RlRJSEZ1LUVTV3ZEaWZBMkFZZTNsQXIx", "title": "UGC: Get Home", "meta": "English · AU", "img": "", "style": "UGC"}, {"k": "VXlVNkY2ejhXOVBLak5xQ2E5bDJjVmpsdnFlTE42MjIx", "title": "UGC: Pick-Up Jeans", "meta": "English · UK", "img": "", "style": "UGC"}, {"k": "a0tSQ0ZpUU5IUEIyUmZ4Vno0Ykh6UjhGSTZDYU9ITFQx", "title": "UGC: Can't Get Up", "meta": "English · AU", "img": "", "style": "UGC"}, {"k": "VWUzQWY1ZVhZenZvaDVTbFpyVHlLLVNablozOVB2WXox", "title": "UGC: The Door", "meta": "English · UK", "img": "", "style": "UGC"}, {"k": "MDU4djNtWTBTUmJFZnpWczcyVTFuUFBuaGdrVlRXdG4x", "title": "UGC: Yes or No", "meta": "English · AU", "img": "", "style": "UGC"}, {"k": "U2RNTFR2UUF2YTZ2VGNNQUk4dDdhbFZ5UUsyZWVWLTQx", "title": "UGC: Does It Work?", "meta": "English · AU", "img": "", "style": "UGC"}, {"k": "YkpkRWF5R3Z3dF94Zmk4YmNmeXcyenQtY0E1UGlucDMx", "title": "UGC: Comfy Pants", "meta": "English · AU", "img": "", "style": "UGC"}, {"k": "a3BHTFRZeFcycXlUbHVxVllJLURxUno0Mmdjc0VIS3Qx", "title": "AI Podcast Ad 02", "meta": "Conversation format", "img": "", "style": "Podcast"}], STYLES=["Drama Ads", "Song Ads", "Animations", "VSL", "UGC", "Podcast"], STAGES=[["Research", "Brief & reference teardown", "I study your product, audience and claims, then break down a winning reference ad: the hook, the pacing, the angles and why it converts.", ["Read the brief, product and audience", "Tear down a winning reference ad", "List what we can and can't claim"], ["Production brief", "Reference teardown", "Angle list"]], ["Writing", "Script & hook stack", "Angles and personas, a claims check so nothing risky gets said, then the script plus three or more hooks to test on one body.", ["Pick the strongest angle", "Write the script around problem, proof and CTA", "Write 3+ openings for the same body"], ["Approved script", "Hook stack", "Claims check"]], ["Look", "Style lock", "One look chosen up front, like cinematic drama, Pixar 3D, claymation, UGC or animated, with lighting, palette and lens locked so every shot matches.", ["Choose the style for the audience", "Lock lighting, palette and lens", "Approve one style frame"], ["Style frame", "Look notes"]], ["Cast", "Characters & locations", "Character sheets and location plates built as references, so the same face, outfit, set and product carry through every scene.", ["Build character sheets", "Build location plates", "Load real product references"], ["Character sheets", "Location plates", "Product references"]], ["Plan", "Shot list & prompts", "A shot direction table with shot size, angle, camera move and acting for every line, plus the B-roll, all written as generation prompts.", ["Plan camera and acting per line", "Plan B-roll for every claim", "Write the prompt sheet"], ["Shot direction table", "B-roll list", "Prompt sheet"]], ["Make", "Image & video generation", "Keyframes first, then clips in Kling, Seedance, Higgsfield and others. Every clip is checked for faces, hands, product and continuity, and redone if it fails.", ["Generate keyframes", "Turn keyframes into clips", "Check every clip, redo the misses"], ["Approved clips"]], ["Sound", "Voice, lip-sync & music", "Voiceover or dialogue, lip-sync, an original song for song ads, plus SFX and music mixed to sit under the voice.", ["Record AI voices with real emotion", "Sync lips to dialogue", "Mix music and SFX under the voice"], ["Voice and dialogue", "Music and SFX"]], ["Edit", "Edit & captions", "Assembly in CapCut Pro with cuts timed to the voice, word-accurate captions, on-screen text and the product reveal. Every hook gets its own version.", ["Cut to the voice", "Add word-accurate captions", "Export one version per hook"], ["Hook versions", "Captioned cuts"]], ["Deliver", "QA & export", "A final check of sound levels, captions, sync and the product shot, then export in the formats you need for Meta, TikTok and YouTube Shorts.", ["Check levels, captions and sync", "Check the product shot", "Export per platform"], ["Launch-ready files"]]], WHY=[["The hook", "First seconds", "Slow camera pan, a logo and some music. The viewer scrolls away before they know what's being sold.", "A pattern interrupt and the problem on screen from the first frame, plus three openings on the same body so you can test which one wins."], ["The script", "Emotional arc", "Pretty clips with no sales argument behind them. It looks expensive and sells nothing.", "Direct-response structure: problem, agitation, proof, product and a clear call to action, with a claims check so nothing risky gets said."], ["Consistency", "Faces & product", "Faces, outfits and product labels change from shot to shot, and viewers notice instantly.", "Character sheets, location plates and real product references keep the same person, set and label in every scene."], ["Pacing & CTA", "Retention to the end", "One long take, flat audio and an ending that fades out with no ask.", "Cuts timed to the voice, word-accurate captions, a clean product reveal and a CTA the viewer can't miss."]];
+// featured showcase
+(function(){const tb=document.getElementById('stabs');let cur=0;
+tb.innerHTML=FEAT.map((v,i)=>`<button class="sht${i?'':' on'}" data-i="${i}"><i>${v.letter}.</i>${esc(v.style)}</button>`).join('');
+function show(i){cur=i;const v=FEAT[i];tb.querySelectorAll('.sht').forEach((b,j)=>b.classList.toggle('on',j===i));
+const p=document.getElementById('spost');p.dataset.k=v.k;p.dataset.title=v.title;
+const im=document.getElementById('simg');im.style.display='';im.onerror=function(){if(v.fb&&this.src.indexOf(v.fb)<0){this.src=v.fb}else{this.style.display='none'}};im.src=v.img||TH(v.k);
+const lb=document.getElementById('slabel');lb.hidden=!v.label;lb.textContent=v.label||'';
+document.getElementById('ssty').textContent=v.style;document.getElementById('stitle').textContent=v.title;document.getElementById('smeta').textContent=v.meta;
+document.getElementById('srole').textContent=v.role;document.getElementById('sstyle2').textContent=v.style;}
+tb.addEventListener('click',e=>{const b=e.target.closest('.sht');if(b)show(+b.dataset.i)});
+document.getElementById('splay').addEventListener('click',()=>openV(document.getElementById('spost')));
+show(0);})();
+// archive
+(function(){const tb=document.getElementById('ftabs'),g=document.getElementById('agrid'),lm=document.getElementById('aload');let cur='All styles',shown=12;
+const keys=['All styles',...STYLES];
+function card(v){return `<div class="pc" data-k="${v.k}" data-title="${esc(v.title)}"><div class="ph"></div><img src="${v.img||TH(v.k)}" loading="lazy" onerror="this.remove()" alt=""><div class="shade"></div>${v.label?`<span class="badge hot">${esc(v.label)}</span>`:''}<span class="play">▶</span><div class="cap"><span class="sty">${esc(v.style)}</span><b>${esc(v.title)}</b><small>${esc(v.meta)}</small></div></div>`}
+function draw(){tb.innerHTML=keys.map(k=>`<button class="tab${k===cur?' on':''}" data-k="${k}">${k}</button>`).join('');
+const L=cur==='All styles'?ARCH:ARCH.filter(v=>v.style===cur);g.innerHTML=L.slice(0,shown).map(card).join('');lm.style.display=L.length>shown?'':'none'}
+tb.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=b.dataset.k;shown=12;draw()});
+lm.addEventListener('click',()=>{shown+=12;draw()});draw();})();
+// pipeline stepper
+(function(){const l=document.getElementById('stgl'),p=document.getElementById('stgp');
+function show(i){l.querySelectorAll('.stg').forEach((b,j)=>b.classList.toggle('on',j===i));const s=STAGES[i];
+p.innerHTML=`<div class="sph"><span>Stage ${String(i+1).padStart(2,'0')} of ${String(STAGES.length).padStart(2,'0')}</span><em>${esc(s[0])}</em></div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><div class="spx"><span>What happens</span>${s[3].map(x=>`<div>→ ${esc(x)}</div>`).join('')}<div class="ok">✓ Checked before the next stage</div></div><div class="spd"><span>Stage deliverables</span><div>${s[4].map(x=>`<b>${esc(x)}</b>`).join('')}</div></div><div class="spn"><button ${i?'':'disabled'} data-d="-1">← Previous</button><button ${i<STAGES.length-1?'':'disabled'} data-d="1">Next stage →</button></div>`;p.dataset.i=i}
+l.addEventListener('click',e=>{const b=e.target.closest('.stg');if(b)show(+b.dataset.i)});
+p.addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b&&!b.disabled)show(+p.dataset.i+ +b.dataset.d)});show(0);})();
+// why
+(function(){const t=document.querySelectorAll('.wtab');function show(i){t.forEach((b,j)=>b.classList.toggle('on',j===i));const w=WHY[i];document.getElementById('wt1').textContent=w[0];document.getElementById('wt2').textContent=w[0];document.getElementById('wb').textContent=w[2];document.getElementById('wg').textContent=w[3]}
+t.forEach(b=>b.addEventListener('click',()=>show(+b.dataset.i)));show(0);
+document.querySelectorAll('.wsb').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.wsb').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('wv-ai').hidden=b.dataset.v!=='ai';document.getElementById('wv-tr').hidden=b.dataset.v!=='tr'}))})();
+// filters for skills + tools
+function filt(tabId,cards,cats,searchId){const tb=document.getElementById(tabId);let cur='All';
+tb.innerHTML=['All',...cats].map(c=>`<button class="tab${c==='All'?' on':''}" data-c="${c}">${c}</button>`).join('');
+const q=searchId?document.getElementById(searchId):null;
+function run(){const s=q?q.value.trim().toLowerCase():'';cards.forEach(el=>{const ok=(cur==='All'||el.dataset.c===cur)&&(!s||el.textContent.toLowerCase().includes(s));el.style.display=ok?'':'none'})}
+tb.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=b.dataset.c;tb.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));run()});if(q)q.addEventListener('input',run)}
+filt('stb',[...document.querySelectorAll('.sk')],["AI content creation", "Commercial creative", "Production workflow", "AI systems"],'sq');
+filt('ttb',[...document.querySelectorAll('.tl')],["AI video", "AI image", "Editing", "AI systems", "Platforms"],null);
+// copy buttons
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy);const t=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=t,1400)}));
 // player
 const modal=document.getElementById('modal'),mbox=document.getElementById('mbox'),mframe=document.getElementById('mframe');
-function openV(el){mframe.innerHTML=`<iframe src="${PV(el.dataset.k)}" allow="autoplay; fullscreen" allowfullscreen></iframe><div class="mask" aria-hidden="true"></div>`;document.getElementById('mtitle').textContent=el.dataset.title||'Video';mbox.classList.toggle('wide',el.dataset.wide==='1');modal.classList.add('open')}
+function openV(el){if(!el.dataset.k)return;mframe.innerHTML=`<iframe src="${PV(el.dataset.k)}" allow="autoplay; fullscreen" allowfullscreen></iframe><div class="mask" aria-hidden="true"></div>`;document.getElementById('mtitle').textContent=el.dataset.title||'Video';mbox.classList.toggle('wide',el.dataset.wide==='1');modal.classList.add('open')}
 function closeV(){modal.classList.remove('open');mframe.innerHTML=''}
 document.addEventListener('click',e=>{const p=e.target.closest('.pc');if(p)openV(p)});
 document.getElementById('mclose').addEventListener('click',closeV);
